@@ -10893,6 +10893,11 @@ hash = "096ac785c032243225c3193afdb134326f734c2598f410c5ac92e56f7d81370d"
 metafile = true
 
 [[files]]
+file = "mods/craftable-notch-apple.pw.toml"
+hash = "7452cf0d1a1ca2f26373bbf5fc142136d5faa4cd6e574d72327113d92349ea9a"
+metafile = true
+
+[[files]]
 file = "mods/crafting-tweaks.pw.toml"
 hash = "9942062b933fc042f551ff9539c81ca37ef8e97eec7d35f7800805a9d285b956"
 metafile = true
