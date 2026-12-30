@@ -1,6 +1,6 @@
 name = "hidehands-1.21.1-4.8"
 filename = "hidehands-1.21.1-4.8.jar"
-side = "both"
+side = "client"
 
 [download]
 url = "https://cdn.modrinth.com/data/HIhV91PH/versions/wx78jgv1/hidehands-1.21.1-4.8.jar"

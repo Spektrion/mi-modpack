@@ -1,6 +1,6 @@
 name = "sodium-neoforge-0.8.15-mc1.21.1"
 filename = "sodium-neoforge-0.8.15-mc1.21.1.jar"
-side = "both"
+side = "client"
 
 [download]
 url = "https://cdn.modrinth.com/data/AANobbMI/versions/npJ9iftz/sodium-neoforge-0.8.15%2Bmc1.21.1.jar"

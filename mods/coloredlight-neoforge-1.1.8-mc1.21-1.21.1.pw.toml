@@ -1,6 +1,6 @@
 name = "coloredlight-neoforge-1.1.8-mc1.21-1.21.1"
 filename = "coloredlight-neoforge-1.1.8-mc1.21-1.21.1.jar"
-side = "both"
+side = "client"
 
 [download]
 url = "https://cdn.modrinth.com/data/RdAn1ADa/versions/ghpz1xvI/coloredlight-neoforge-1.1.8%2Bmc1.21-1.21.1.jar"

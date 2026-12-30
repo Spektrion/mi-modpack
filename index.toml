@@ -9382,7 +9382,7 @@ hash = "4a6d510b7e0157027b1cf2022184567fd5387aa09d08db108cb0369ba371ddbe"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "baed5e6dc93f4a6dfdc4d7126d61f21425e41499dbf0dbea2e6700003619d69e"
+hash = "fdc91e2ba85f00da303a8d1e2480a64385d2e9f6cff3c063e9727b167777217f"
 
 [[files]]
 file = "config/fairtaming-server.toml"
@@ -9498,7 +9498,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "1220e4b9d11b75d351fcfb1825920440943a6b1e2823ee2f70b43f0c40f99452"
+hash = "7851824b67d33c2e2fa822a5c0534504a66686d84809329d22db022e4e518103"
 
 [[files]]
 file = "config/ironfurnaces-common.toml"
@@ -9681,16 +9681,20 @@ file = "config/papyrus-server.toml"
 hash = "bc6881f48c49869c2c0716bdf0d7a774592ecd02f059b9532e82988a6e2ef6a4"
 
 [[files]]
+file = "config/papyrus/defaults/!README.txt"
+hash = "c7c88859c409b1aace6ef3dd3f528a5aa88f3316600b8496894472f846f80ac5"
+
+[[files]]
 file = "config/papyrus/defaults/chunkloaders-common.toml"
-hash = "c34cd1e227382431e0c574c4a67f52c36e1cadd8f5c06b2079cf4431858fc66b"
+hash = "d95cbdb1abe8e19a0d66c2bedbdd734a0f700f1f5c1cc2752fb24d41673f8b5f"
 
 [[files]]
 file = "config/papyrus/defaults/papyrus-client.toml"
-hash = "45373aed347d059093e2603de9a871c1e7fef6b2137b6645f16c48ad1596271c"
+hash = "970ca7327cc197398fa9e06d8c4932bf749bb5a6baae6835c44b4d4621b79747"
 
 [[files]]
 file = "config/papyrus/defaults/papyrus-server.toml"
-hash = "c6b7fa4bb3be4616e25bc2d008e718e2a8cbbaa42d9606f455a2492b1f743ed9"
+hash = "e6d7cd87f333c88c16332e46b328f2d2e393afa284685ce23c92284e15e19487"
 
 [[files]]
 file = "config/placebo.cfg"
@@ -10574,7 +10578,7 @@ hash = "e0652d971e2a299460b13412ee5b6ebe5731fdf7717b798de73a8c9082dbb722"
 
 [[files]]
 file = "config/realistic-landing.properties"
-hash = "3128b2e10d17da012647d6e7da2fb2e6938b5ffde2c5e1df197a0b1c65d259c1"
+hash = "852213c04eb47e9dd81f645f1e5b81342d44a79b5572b6dfbe4a84f0398b37d5"
 
 [[files]]
 file = "config/realistic-takeoff-aircraft.properties"
@@ -10586,7 +10590,7 @@ hash = "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa"
 
 [[files]]
 file = "config/realistic-takeoff.properties"
-hash = "947b8ba329729d1fe3b46e928fb178f18cfcbab0d47c9608cc03cea94057b429"
+hash = "bb9180afc8a6cacd3789bb0374df216a09b326a7663c6ba57e35ef4c4f642dd1"
 
 [[files]]
 file = "config/reap-server.toml"
@@ -10722,7 +10726,7 @@ hash = "340ba3ccfe9ff2e57325ca1cf40bc23a17f27b435f999c388ccc7def50c57aad"
 
 [[files]]
 file = "config/voxelsprout/report.json"
-hash = "4913381aa6890cea51ee1859445b2b48612d22ccdb0a11919058340259f3e6f0"
+hash = "efecdc467f9bda4eae0553f39b64195a080cfd991a777a3924f66c81ef5c3a9a"
 
 [[files]]
 file = "config/voxelsprout/saves.json"
@@ -10764,7 +10768,7 @@ metafile = true
 
 [[files]]
 file = "mods/BadOptimizations-3.0.3-1.20.6-1.21.8.pw.toml"
-hash = "4aa40ed722a2fd1b8f012f77ef783fcd2834c3d4c7c419fdfeae95aa058356bb"
+hash = "02c5145689d4554759f087a53f47b0b4fae230f528489d1d939b5ae8ad65a451"
 metafile = true
 
 [[files]]
@@ -10774,7 +10778,7 @@ metafile = true
 
 [[files]]
 file = "mods/BridgingMod-2.6.2+1.21.1.neoforge-release.pw.toml"
-hash = "4cefa39ecadf1052c9523bd24f0733f177bba3f3758f3af9bd14812379be0b04"
+hash = "2395e8a51f0a22953ed426e75327a1cc6fdd12415c0a0e0f86e695889cd748bf"
 metafile = true
 
 [[files]]
@@ -10789,7 +10793,7 @@ metafile = true
 
 [[files]]
 file = "mods/Controlling-neoforge-1.21.1-19.0.7.pw.toml"
-hash = "0cac95094331a65ad10a835d25c8de1efd9b5451623656aacf946671bf01b32f"
+hash = "0f6e971121183cf3108ae9410f8eb4e535cefdbd70fb340c924bcf077feef82f"
 metafile = true
 
 [[files]]
@@ -10809,7 +10813,7 @@ metafile = true
 
 [[files]]
 file = "mods/ImmediatelyFast-NeoForge-1.6.16-1.21.1.pw.toml"
-hash = "c414eeb1ce6baf637a4e9f2e08073128939ccf896c4e22ab3e18f8cff2bda8ad"
+hash = "1e0df2e8a61165f96f0cb6311645a35480b38510d1e434fbfbce391d31bc76fb"
 metafile = true
 
 [[files]]
@@ -10849,7 +10853,7 @@ metafile = true
 
 [[files]]
 file = "mods/MouseTweaks-neoforge-mc1.21-2.26.1.pw.toml"
-hash = "04a7e6d6ea4077f006c2edcd1e73ef428f99e23d46221535992f5b5f3584300c"
+hash = "050264ef510369660332bd7e3f35e79364ee996f58a83281d58551384120e138"
 metafile = true
 
 [[files]]
@@ -10869,17 +10873,17 @@ metafile = true
 
 [[files]]
 file = "mods/Resourcify-1.21.1-neoforge-1.8.10.pw.toml"
-hash = "6c8ff2908e0baf6e13789579b36fc3411f0ebf0279510663bda27861ae0b57f0"
+hash = "48486e947dface591df68d306b3d5531f9d096e27dcbda5ca987fc9b460b986b"
 metafile = true
 
 [[files]]
 file = "mods/Searchables-neoforge-1.21.1-1.0.2.pw.toml"
-hash = "41930cff5bcdd04b0ec78acbe2524baaaaf67ff58fc8c596f53deb37226666e5"
+hash = "ec8669a1295d24178812b7dec90ef9a06bab73f348cdb56457202ae3197d3eae"
 metafile = true
 
 [[files]]
 file = "mods/SimplyTooltips-neoforge-0.1.5.pw.toml"
-hash = "87f3b07e35f37a62c02df6211e402611149462fec2674ae0a3605e8916951e7e"
+hash = "0ed78516cac28f33b012ad7209026ba81782cf7d68b42f4135d02f26525f525f"
 metafile = true
 
 [[files]]
@@ -10934,7 +10938,7 @@ metafile = true
 
 [[files]]
 file = "mods/buildprint-neoforge-0.5.0-1.21.1.pw.toml"
-hash = "6268a750a398607afda01382ebb74835c0dfad6538035f6d2fd991309645c9b5"
+hash = "73c809d75e57ae5a9d99afc2831f128ce5723fbc8e650c478f9659b0a80062a9"
 metafile = true
 
 [[files]]
@@ -10974,7 +10978,7 @@ metafile = true
 
 [[files]]
 file = "mods/coloredlight-neoforge-1.1.8-mc1.21-1.21.1.pw.toml"
-hash = "c5a6c14863d1b7afef238dd6677cdafb1639f0c723dc7aef1e48823db2a3c456"
+hash = "d78a5b930330a365e4b27d9fd7e4ca364c3234d0cacee480ce3599ddd7cc0ed8"
 metafile = true
 
 [[files]]
@@ -11099,12 +11103,12 @@ metafile = true
 
 [[files]]
 file = "mods/entityculling-neoforge-1.12.3-mc1.21.1.pw.toml"
-hash = "95733ec5714d3b0bd7fdf3ce9bf49073eac88b727e4b0afc8fdebad63571fc4f"
+hash = "c0090a26e75085239a4cf5985c56d2608a8603fca88315a63f0ac6c5acd96575"
 metafile = true
 
 [[files]]
 file = "mods/fast-ip-ping-v1.0.13-mc1.21.1-neoforge.pw.toml"
-hash = "e469f23f9550da777ea0818ae29a825ba88e3b40afed7189d49cd509f43668e8"
+hash = "886fe6d8f94263c4cedc4c73ed129cc381a8c07a0b27d3c391ca36c7901499c0"
 metafile = true
 
 [[files]]
@@ -11154,7 +11158,7 @@ metafile = true
 
 [[files]]
 file = "mods/fusion-1.3.20-neoforge-mc1.21.1.pw.toml"
-hash = "60317570ac70d870382c8afd87a5aa7cafe4ed5557738c685e3f60d908c90a82"
+hash = "f5fd858c637cf2e56e9296681a4f334d59eeb049d642c492e9e106e20bff914e"
 metafile = true
 
 [[files]]
@@ -11179,7 +11183,7 @@ metafile = true
 
 [[files]]
 file = "mods/hidehands-1.21.1-4.8.pw.toml"
-hash = "061da381c95c7af2403c51e7db07d944bb39c9458793d42a8bc44ee0ca35146a"
+hash = "112a774c35f3771a0a211ffd5b52dffb8ee2dd0682085e20b3b6381132d04eda"
 metafile = true
 
 [[files]]
@@ -11199,7 +11203,7 @@ metafile = true
 
 [[files]]
 file = "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.pw.toml"
-hash = "f84c0f10d1276b98635532f48291ae1b26175bfb3e1b957b6d75acf8fbd4b1e8"
+hash = "c0e6f59d8b13925f065899f6a027f361becd3e29cca2c9f949b03342ab024ef1"
 metafile = true
 
 [[files]]
@@ -11219,7 +11223,7 @@ metafile = true
 
 [[files]]
 file = "mods/jumpoverfences-neoforge-1.21.1-1.6.1.pw.toml"
-hash = "9a4f9eb4bafd5f078e68e340ae340f1a8c585690ff28ac0812bd64f20aa64a3d"
+hash = "365ca699278e8f6a7a32b90ca6773ee634d616927136acdf490af2ffbf47d531"
 metafile = true
 
 [[files]]
@@ -11229,7 +11233,7 @@ metafile = true
 
 [[files]]
 file = "mods/justzoom_neoforge_3.1.0_MC_1.21.1.pw.toml"
-hash = "583cae9c38feb7e08d8499d741fe19bfdc6f01753f85a9ab22a6372d1669bd11"
+hash = "e95ff42a25e8882b74116ca8e65360672c7e7becb3bc5949ec1f0b74948070e5"
 metafile = true
 
 [[files]]
@@ -11279,7 +11283,7 @@ metafile = true
 
 [[files]]
 file = "mods/moreculling-neoforge-1.21.1-1.0.11.pw.toml"
-hash = "352d9bf32ab3ba7353241d70b2f2e25730e129190cc2803d0931809a2ecd5558"
+hash = "027c2d5446399b79764c80f986f7e4c8e6b4ec6b623c3bc96c932906e19264e8"
 metafile = true
 
 [[files]]
@@ -11294,7 +11298,7 @@ metafile = true
 
 [[files]]
 file = "mods/notenoughanimations-neoforge-1.12.8-mc1.21.1.pw.toml"
-hash = "78e354a1240f2c830700f784dc0d8b2a5fc59146e39b66c99c6d860fa27cd523"
+hash = "92bd3907f6ff8bb9822e87e65b286fde8007450dc5998a0e7a83a2f998eb5da5"
 metafile = true
 
 [[files]]
@@ -11374,12 +11378,12 @@ metafile = true
 
 [[files]]
 file = "mods/sodium-extra-neoforge-0.9.7-mc1.21.1.pw.toml"
-hash = "8a2c08ce165431ade9066e3bdc4b6c2837dcbb9f75d569f856bc0eb8af2292f7"
+hash = "03c6c8505dd649fbcf961b1b9dfdee5b6d580c0bc8a474bdc5ebc85e8377d7c0"
 metafile = true
 
 [[files]]
 file = "mods/sodium-neoforge-0.8.15-mc1.21.1.pw.toml"
-hash = "607d61397fa9a13c3e2a8affa5d481eb8f2fa538db972deda4f8c490b975bb8c"
+hash = "86eefd633a2ef171450b0329aa2b3df5be904f66f72a345007f2aa680b4e3db7"
 metafile = true
 
 [[files]]
