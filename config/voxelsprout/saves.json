@@ -10,7 +10,7 @@
     }
   },
   "Mundo nuevo": {
-    "last": "sp:Mundo nuevo:acf14ca9",
+    "last": "sp:Mundo nuevo:c0e8e3dc",
     "saves": {
       "sp:Mundo nuevo": {
         "id": "c5bf8e02-a9d4-4500-a4af-7839889ba72e",
@@ -41,6 +41,11 @@
         "id": "acf14ca9-8e57-4ddf-bb2e-a8c716e8c8dc",
         "seed": 8013643172030260092,
         "firstSeen": 1798490375
+      },
+      "sp:Mundo nuevo:c0e8e3dc": {
+        "id": "c0e8e3dc-5a6f-4f74-b1f4-60de4dcc42c6",
+        "seed": 5077177679391303690,
+        "firstSeen": 1798614044
       }
     }
   },

@@ -1,0 +1,12 @@
+name = "nightlights-neoforge-1.21.1-1.6.1"
+filename = "nightlights-neoforge-1.21.1-1.6.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/rGzJrU0n/versions/CK8CPfr0/nightlights-neoforge-1.21.1-1.6.1.jar"
+hash-format = "sha512"
+hash = "7086da63a9ed821ef64e69731bbd6a925a69c4ade27bf5c66d808f8ec3cfa0e0c23eebfb0c724beff72265ac9fefca030c0bb17dd97ad6e9707c78ed9101e15c"
+
+[update.modrinth]
+mod-id = "rGzJrU0n"
+version = "CK8CPfr0"

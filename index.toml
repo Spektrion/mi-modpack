@@ -82,7 +82,7 @@ hash = "7d747bf72a1d968e36047d83bc48f8cb67332c23fb08c05af38837ca8a43e66c"
 
 [[files]]
 file = "config/Veinminer/metrics-server.json"
-hash = "ded2629333d9d50f74a017c6ee61c3fb08cb199b9d01f7b3c6787f765e59b995"
+hash = "79f9c63a3dd7b893467398f4189c4ac14cac29000b0ee256ebff980b0e0c330a"
 
 [[files]]
 file = "config/Veinminer/settings.json"
@@ -9382,7 +9382,7 @@ hash = "4a6d510b7e0157027b1cf2022184567fd5387aa09d08db108cb0369ba371ddbe"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "59b5441bc9c167b3b57137a2b6ac380a60b2a1b25787e4329964645644781555"
+hash = "d1ad08b28708c24fe9be8c02069f1650048d909a97d0c0195a8ce2e5f0e8dee1"
 
 [[files]]
 file = "config/fairtaming-server.toml"
@@ -9498,7 +9498,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "b670eb9e368d6ed2e3ac90ed1f1f39b4e1355827a4cdf1fdcbbab4acf876e17f"
+hash = "04b616e18cf290b9dcf9c35cda8c7f3d49a7bc2a9ff103318d970afb3159bd31"
 
 [[files]]
 file = "config/ironfurnaces-common.toml"
@@ -9518,11 +9518,11 @@ hash = "622cf5efaea3d359d81519153989e7abed7a36f50f145160d1baff83eba57c6e"
 
 [[files]]
 file = "config/jade/plugins.json"
-hash = "b5baf5aa555b41ddbc15fd42f54887667355789b90054734a1b3318c441a8146"
+hash = "0a8e0a05f8db6bc9f06ac2d1f065cf4038937881565086844b197cd08fbf7979"
 
 [[files]]
 file = "config/jade/sort-order.json"
-hash = "f8c132c5262d9dc4683ffa80e9828d62b21f4bc766acd60a21340a20e7488dde"
+hash = "4e6b0843a2578c425a3b61da9148c22e151fcb5a2b2fc469f405fb1ab11b38ef"
 
 [[files]]
 file = "config/jei/blacklist.json"
@@ -9546,7 +9546,7 @@ hash = "e64349cae34367965848d7fb390dcd6a52d23c012c4711005a70084d958cee67"
 
 [[files]]
 file = "config/jei/client/ingredient-list-mod-sort-order.ini"
-hash = "184689c8a1437587c6b45b9741dd3c4f03b2b61ee4c9e4026a9e514443ced24a"
+hash = "f7d3b1cd81d37c3478ea4c8063d7c284884533615498a9c0a00202a70e847b55"
 
 [[files]]
 file = "config/jei/client/ingredient-list-type-sort-order.ini"
@@ -9667,6 +9667,18 @@ hash = "0f6d56b78517db000f8326f434f10c3c6ebcb5504fe632123e8e740df397805b"
 [[files]]
 file = "config/neoforge-server.toml"
 hash = "0f1415d7fef6d7f6194275501d500b633dd3310aea40d64128edd1b096372f60"
+
+[[files]]
+file = "config/nightlights.json"
+hash = "ff8608bc88101c36f425994b15c9beaffdaf72767fffe8b524c34ff41139f0e9"
+
+[[files]]
+file = "config/nightlights/README.md"
+hash = "f8faddbe5c7090fb43ae918c338084cdf706ab2f2b7c7db2472ed59dbed4b620"
+
+[[files]]
+file = "config/nightlights/complementary-block.properties"
+hash = "0f28148838530680617568c4b7d21d2061444a2d09b60b079312b5461a4d90a1"
 
 [[files]]
 file = "config/notenoughanimations.json"
@@ -10578,7 +10590,7 @@ hash = "e0652d971e2a299460b13412ee5b6ebe5731fdf7717b798de73a8c9082dbb722"
 
 [[files]]
 file = "config/realistic-landing.properties"
-hash = "485898b445206b0db1874713bb554285e1f3a8d3606272492d9f471c3798f773"
+hash = "37568b1258940d63aba0728894bb3d9f21ba4ad7b24591d3a93767b1c7f3ae13"
 
 [[files]]
 file = "config/realistic-takeoff-aircraft.properties"
@@ -10590,7 +10602,7 @@ hash = "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa"
 
 [[files]]
 file = "config/realistic-takeoff.properties"
-hash = "ca30d25fa313b3b31fd573da9a5aa1bffb05a867cd8f568d109f7ba55b9d7773"
+hash = "325bc1acf45ff2536e1b1414c560549b957e55ed1aba8234b6106352c455009d"
 
 [[files]]
 file = "config/reap-server.toml"
@@ -10726,11 +10738,11 @@ hash = "340ba3ccfe9ff2e57325ca1cf40bc23a17f27b435f999c388ccc7def50c57aad"
 
 [[files]]
 file = "config/voxelsprout/report.json"
-hash = "3314ef3435292ba8666144f195f53c1bb01f0b3e2f0062b3f459b9bcafe30702"
+hash = "0c582978a68b993df79f4f6b29e80f14d825f5733d5c6b9b9248a4a484bdc98a"
 
 [[files]]
 file = "config/voxelsprout/saves.json"
-hash = "84bba57df1bd8135500d3e8c45501418cbbf9d6fe88f2e70125f521583423c67"
+hash = "be331959b4dd77efb8761b26e70f7e0c03fb335551b576e82fdab30ea3eedee6"
 
 [[files]]
 file = "config/wyrmroost/client.toml"
@@ -11287,6 +11299,11 @@ hash = "78cf82fda4c8a7ea9556cf4481b43f38762151bcac0a09fd412f82d5f0883cc7"
 metafile = true
 
 [[files]]
+file = "mods/nightlights-neoforge-1.21.1-1.6.1.pw.toml"
+hash = "a8de8fc98b423bb258ed0bd8019c028fdcb10a5b6206aedc2067354a549d00f8"
+metafile = true
+
+[[files]]
 file = "mods/noisium-neoforge-2.7.0+mc1.21-1.21.1.pw.toml"
 hash = "50f864c7c1512f722e12c44eab0ab3112eae4b9ba7d1fa0209b4d3110f39fad4"
 metafile = true
@@ -11389,11 +11406,6 @@ metafile = true
 [[files]]
 file = "mods/supermartijn642corelib-1.1.30-neoforge-mc1.21.pw.toml"
 hash = "7f43ba45404668586e2e31baca7ac3d0746f53a76710ba7f25fdc63824080a60"
-metafile = true
-
-[[files]]
-file = "mods/tech-lights.pw.toml"
-hash = "58b7e31ea429982df3cf5d4c09714ba6585b517ffb42e292742d0c7a681af011"
 metafile = true
 
 [[files]]
