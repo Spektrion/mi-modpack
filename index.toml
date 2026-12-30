@@ -9382,7 +9382,7 @@ hash = "4a6d510b7e0157027b1cf2022184567fd5387aa09d08db108cb0369ba371ddbe"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "fdc91e2ba85f00da303a8d1e2480a64385d2e9f6cff3c063e9727b167777217f"
+hash = "59b5441bc9c167b3b57137a2b6ac380a60b2a1b25787e4329964645644781555"
 
 [[files]]
 file = "config/fairtaming-server.toml"
@@ -9498,7 +9498,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "7851824b67d33c2e2fa822a5c0534504a66686d84809329d22db022e4e518103"
+hash = "b670eb9e368d6ed2e3ac90ed1f1f39b4e1355827a4cdf1fdcbbab4acf876e17f"
 
 [[files]]
 file = "config/ironfurnaces-common.toml"
@@ -10578,7 +10578,7 @@ hash = "e0652d971e2a299460b13412ee5b6ebe5731fdf7717b798de73a8c9082dbb722"
 
 [[files]]
 file = "config/realistic-landing.properties"
-hash = "852213c04eb47e9dd81f645f1e5b81342d44a79b5572b6dfbe4a84f0398b37d5"
+hash = "485898b445206b0db1874713bb554285e1f3a8d3606272492d9f471c3798f773"
 
 [[files]]
 file = "config/realistic-takeoff-aircraft.properties"
@@ -10590,7 +10590,7 @@ hash = "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa"
 
 [[files]]
 file = "config/realistic-takeoff.properties"
-hash = "bb9180afc8a6cacd3789bb0374df216a09b326a7663c6ba57e35ef4c4f642dd1"
+hash = "ca30d25fa313b3b31fd573da9a5aa1bffb05a867cd8f568d109f7ba55b9d7773"
 
 [[files]]
 file = "config/reap-server.toml"
@@ -10726,7 +10726,7 @@ hash = "340ba3ccfe9ff2e57325ca1cf40bc23a17f27b435f999c388ccc7def50c57aad"
 
 [[files]]
 file = "config/voxelsprout/report.json"
-hash = "efecdc467f9bda4eae0553f39b64195a080cfd991a777a3924f66c81ef5c3a9a"
+hash = "3314ef3435292ba8666144f195f53c1bb01f0b3e2f0062b3f459b9bcafe30702"
 
 [[files]]
 file = "config/voxelsprout/saves.json"
@@ -10974,11 +10974,6 @@ metafile = true
 [[files]]
 file = "mods/collective-1.21.1-9.11.pw.toml"
 hash = "069266c47e867fa7ebde7b8981b719f8fddbbbd6dd0e9feec315a7bc685a774e"
-metafile = true
-
-[[files]]
-file = "mods/coloredlight-neoforge-1.1.8-mc1.21-1.21.1.pw.toml"
-hash = "d78a5b930330a365e4b27d9fd7e4ca364c3234d0cacee480ce3599ddd7cc0ed8"
 metafile = true
 
 [[files]]
