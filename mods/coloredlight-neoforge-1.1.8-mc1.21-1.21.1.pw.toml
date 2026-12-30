@@ -1,0 +1,12 @@
+name = "coloredlight-neoforge-1.1.8-mc1.21-1.21.1"
+filename = "coloredlight-neoforge-1.1.8-mc1.21-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/RdAn1ADa/versions/ghpz1xvI/coloredlight-neoforge-1.1.8%2Bmc1.21-1.21.1.jar"
+hash-format = "sha512"
+hash = "6ef07d5aaeb955b42f22f4d3a9a816cd23a73a22e3d17cd064e1131c78561c9d4dfd70ab1892e925a3f10d7a8a8681a3cdf7ff4c7c25e152a7efcabad50bee5b"
+
+[update.modrinth]
+mod-id = "RdAn1ADa"
+version = "ghpz1xvI"

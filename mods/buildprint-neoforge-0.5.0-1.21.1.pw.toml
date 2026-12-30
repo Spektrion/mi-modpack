@@ -1,0 +1,12 @@
+name = "buildprint-neoforge-0.5.0-1.21.1"
+filename = "buildprint-neoforge-0.5.0-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/pa8th8fX/versions/K0R0bkFo/buildprint-neoforge-0.5.0%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "71e91941e3a7bb120dd38867eaee10fbbf7295c9b9055a5cfa340967dbd3b6e2e242e19da71d5a78c06c981ec62da8c151b9c439651b29c5c77a47e002afd6bc"
+
+[update.modrinth]
+mod-id = "pa8th8fX"
+version = "K0R0bkFo"

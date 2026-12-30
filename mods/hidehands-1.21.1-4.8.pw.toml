@@ -1,0 +1,12 @@
+name = "hidehands-1.21.1-4.8"
+filename = "hidehands-1.21.1-4.8.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/HIhV91PH/versions/wx78jgv1/hidehands-1.21.1-4.8.jar"
+hash-format = "sha512"
+hash = "215b8098fffc65ef7a6288d7b9d14c47f7f69a356944996797da6650e5954ff8b8d3e626ddbd9f64b5c40c75e46738dd86dd2a0fcd75f5e0b7370e02c95fd95d"
+
+[update.modrinth]
+mod-id = "HIhV91PH"
+version = "wx78jgv1"

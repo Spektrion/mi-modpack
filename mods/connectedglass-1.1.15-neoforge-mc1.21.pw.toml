@@ -1,0 +1,12 @@
+name = "connectedglass-1.1.15-neoforge-mc1.21"
+filename = "connectedglass-1.1.15-neoforge-mc1.21.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/DghO0R02/versions/4GtM6EsM/connectedglass-1.1.15-neoforge-mc1.21.jar"
+hash-format = "sha512"
+hash = "836c78c2a9240065ddeffe26f8ed51c0a5ae56d6d7177c677307ff422a2681fe0d2b95bac12d4118a0b8f4f3fefcd69278d203a03a0e11bfd911728f70a925ac"
+
+[update.modrinth]
+mod-id = "DghO0R02"
+version = "4GtM6EsM"

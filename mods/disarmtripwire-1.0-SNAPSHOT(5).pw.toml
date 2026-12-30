@@ -1,0 +1,12 @@
+name = "disarmtripwire-1.0-SNAPSHOT(5)"
+filename = "disarmtripwire-1.0-SNAPSHOT(5).jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/TnGGFa9Z/versions/Nbul87jB/disarmtripwire-1.0-SNAPSHOT%285%29.jar"
+hash-format = "sha512"
+hash = "47b9ab8a77532d8e6ca454e4699ad32d7661c2180cabb6320971d9767d67a08426b7af081e1e32fce8cb13cfa25ea509f115ca65d955f931698c8a86e245a92f"
+
+[update.modrinth]
+mod-id = "TnGGFa9Z"
+version = "Nbul87jB"

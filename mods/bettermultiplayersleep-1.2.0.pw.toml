@@ -1,0 +1,12 @@
+name = "bettermultiplayersleep-1.2.0"
+filename = "bettermultiplayersleep-1.2.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/LxB45e67/versions/PAB1RrRj/bettermultiplayersleep-1.2.0.jar"
+hash-format = "sha512"
+hash = "d53c73ba158612fb50da5c3189d7558653e82006ef921dca926628b7d34b8f4bbdca76828d1178c3a2c3f41f1efeee41f4ed56176a2d365a966b910548cf0f71"
+
+[update.modrinth]
+mod-id = "LxB45e67"
+version = "PAB1RrRj"

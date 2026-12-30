@@ -1,0 +1,12 @@
+name = "UncraftingTable-neoforge-1.5.6-fix.1"
+filename = "UncraftingTable-neoforge-1.5.6-fix.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/d0f1a75r/versions/FNkZuJUx/UncraftingTable-neoforge-1.5.6-fix.1.jar"
+hash-format = "sha512"
+hash = "d9bb3ba07217ee92e4cc2905c52262fd54837b1ebd377c6813d95705a3e0cf98648ba43c76663fdd7fc49c29f3e300d9378cefe847b1f480617c82110d366878"
+
+[update.modrinth]
+mod-id = "d0f1a75r"
+version = "FNkZuJUx"

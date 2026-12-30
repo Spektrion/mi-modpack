@@ -1,0 +1,12 @@
+name = "ungratefulvillagers-1.0.2+1.21.1-neoforge"
+filename = "ungratefulvillagers-1.0.2+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/xX8jSfUy/versions/kFsCqM5r/ungratefulvillagers-1.0.2%2B1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "d9de39d8d22bae9b352f60dfabb4f38d3e8357eec88c96efb528c5a1db0e5ea445e8b17c91cf70680539ba90cbac8369c505b19876738158a06650f07e40e7ef"
+
+[update.modrinth]
+mod-id = "xX8jSfUy"
+version = "kFsCqM5r"

@@ -1,0 +1,12 @@
+name = "inventorymending-1.21.1-2.0"
+filename = "inventorymending-1.21.1-2.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/y6Ryy40D/versions/ruMzqt2j/inventorymending-1.21.1-2.0.jar"
+hash-format = "sha512"
+hash = "023cc564ad2056f4c9e1d7404e15843116cbdfde683f202f98ff0bbf1ab13c40b28b9475155bc553668acf3e1644d2d3563dcaafebeb666bce769569be94308c"
+
+[update.modrinth]
+mod-id = "y6Ryy40D"
+version = "ruMzqt2j"

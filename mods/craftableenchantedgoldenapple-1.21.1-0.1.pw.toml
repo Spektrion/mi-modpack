@@ -1,0 +1,12 @@
+name = "craftableenchantedgoldenapple-1.21.1-0.1"
+filename = "craftableenchantedgoldenapple-1.21.1-0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Sq7h2Ndg/versions/2X2JXp92/craftableenchantedgoldenapple-1.21.1-0.1.jar"
+hash-format = "sha512"
+hash = "6a1c30739a540c879e5ab435d8a0de43872210cd5e1ffca59a42873497d410e55e0acb69d018a5f6cfeaf150c0143f19af73c45e9c56ee153ea9edbca4327e96"
+
+[update.modrinth]
+mod-id = "Sq7h2Ndg"
+version = "2X2JXp92"
