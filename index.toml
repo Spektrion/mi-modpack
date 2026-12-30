@@ -10888,13 +10888,8 @@ hash = "b65ee01fec17228645121952de6dec75053b0b4c59a8c8036d6fa7829819f3f9"
 metafile = true
 
 [[files]]
-file = "mods/craftable-enchanted-golden-apple-forge-fabric.pw.toml"
-hash = "9aa2bea20180efbd4ce54f31e583b95bb58f3423788eeef5d704d5012e843b5a"
-metafile = true
-
-[[files]]
-file = "mods/craftablenametag.pw.toml"
-hash = "bb2e9f90f784f414d16fa14edadacf6f724bd87ed4e829db2f67666bbfbc9479"
+file = "mods/craftable-name-tag.pw.toml"
+hash = "096ac785c032243225c3193afdb134326f734c2598f410c5ac92e56f7d81370d"
 metafile = true
 
 [[files]]
@@ -10969,7 +10964,7 @@ metafile = true
 
 [[files]]
 file = "mods/dreamdisplays.pw.toml"
-hash = "2b848fb7710bff19e5a8bf1d77e49618115355942f0ccdcecbc8c0a4fa548769"
+hash = "6881d911f4f10e3399472b4f88278f6131beccb8e598b55a356a2385cc6ad57a"
 metafile = true
 
 [[files]]
@@ -10994,7 +10989,7 @@ metafile = true
 
 [[files]]
 file = "mods/entityculling.pw.toml"
-hash = "28d0a8aebb1bf7be8b1acef07b9809e1e200f32d85164895990028857a30f18f"
+hash = "d1e078300372d05e18f8e3e08b1a6cfa89f6b318a0001b2ac0025964688844c2"
 metafile = true
 
 [[files]]
@@ -11254,7 +11249,7 @@ metafile = true
 
 [[files]]
 file = "mods/not-enough-animations.pw.toml"
-hash = "37fdbd8e0f93feb2e6b825e71288e1a556100408417d392b4565a30c0f61a853"
+hash = "bd9f244c4ae7f088bc66811cbacfeb8e9d75eeaf1b61e2b0f696a11d49936b85"
 metafile = true
 
 [[files]]
