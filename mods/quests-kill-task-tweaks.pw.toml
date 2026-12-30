@@ -1,0 +1,13 @@
+name = "Quests Kill Task Tweaks"
+filename = "Quest-Kill-Task-neoforge-0.4.2-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "dcf1e03d7f06b414b39ccd374f80ef4394f83424"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9824033
+project-id = 1161828

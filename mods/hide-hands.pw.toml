@@ -1,0 +1,13 @@
+name = "Hide Hands"
+filename = "hidehands-1.21.1-4.8.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "acb0a75745cc60601bd7e21c9adc9929d9c048de"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9224566
+project-id = 379688

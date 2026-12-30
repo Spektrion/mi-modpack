@@ -1,0 +1,13 @@
+name = "HammerLib"
+filename = "HammerLib-1.21.1-21.1.45.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "006256e583adbef536b44b78d3e3fb13a263f32f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10595472
+project-id = 247401

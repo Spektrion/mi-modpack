@@ -1,0 +1,13 @@
+name = "Dream Displays"
+filename = "dreamdisplays-neoforge-1.21.1-1.10.13.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d32f1ffa070b172b78e29b8a0710d331a5130b0d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10408168
+project-id = 1411563

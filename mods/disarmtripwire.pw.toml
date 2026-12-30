@@ -1,0 +1,13 @@
+name = "DisarmTripwire"
+filename = "disarmtripwire-1.0-SNAPSHOT(5).jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c1e7ba73e88628783582c55e1da647d1aa19bdfd"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6831237
+project-id = 1174541

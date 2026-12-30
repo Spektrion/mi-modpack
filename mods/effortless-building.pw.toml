@@ -1,0 +1,13 @@
+name = "Effortless Building"
+filename = "effortlessbuilding-4.4-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "78556a113ede76426b9e32b2fb5fa3ef5f47d935"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10657269
+project-id = 302113

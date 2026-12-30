@@ -1,0 +1,13 @@
+name = "Connected Glass"
+filename = "connectedglass-1.1.15-neoforge-mc1.21.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9c75921c248c306ae22174effa61f01f9a343bef"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10624736
+project-id = 383129

@@ -1,0 +1,13 @@
+name = "Immersive Aircraft: Realistic Takeoff"
+filename = "Realistic-Takeoff-IA-0.0.13-Universal.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c6f791b6f74a5bbe83374d64fe14febdde10b475"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10656795
+project-id = 1584149

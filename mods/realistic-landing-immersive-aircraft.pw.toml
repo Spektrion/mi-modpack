@@ -1,0 +1,13 @@
+name = "Immersive Aircraft: Realistic Landing"
+filename = "Realistic-Landing-IA-0.0.13-Universal.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8102e06592cb0512b0512a159c8f3af6d8457853"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10656776
+project-id = 1566496

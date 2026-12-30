@@ -1,0 +1,13 @@
+name = "SolarFlux Upgrades Plus"
+filename = "SolarFlux-Upgrades-Plus-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d3fd86d09be25c36b37a3387ddfe891d42940cf4"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8272673
+project-id = 1579654
