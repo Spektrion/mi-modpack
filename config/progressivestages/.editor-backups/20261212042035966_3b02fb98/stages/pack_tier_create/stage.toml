@@ -1,0 +1,9 @@
+[schema]
+version = 4
+
+[stage]
+id = "create"
+display_name = "Edad de Create"
+description = "Automatización, aviación y transporte con Create."
+icon = "create:factory_hose"
+category = "Progresión principal"

@@ -1,0 +1,17 @@
+
+
+[cost]
+items = ["minecraft:obsidian:14"]
+xp_levels = 0
+xp_points = 0
+cooldown = "2s"
+refund_percent = 0
+bypass_requirements = false
+
+[rewards]
+items = ["minecraft:obsidian:14"]
+effects = []
+commands = []
+xp_levels = 0
+xp_points = 0
+teleport = ""

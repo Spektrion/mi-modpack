@@ -1,0 +1,33 @@
+[schema]
+version = 4
+
+[stage]
+id = "create"
+display_name = "Edad de Create"
+description = "Automatización, aviación y transporte con Create."
+icon = "create:factory_hose"
+dependency = ["netherita"]
+category = "Progresión principal"
+
+[items]
+locked = [
+    # Bloquea mods completos pero no los materiales de pago
+    "create:copper_ingot",
+    "mekanism:dust:copper",
+    "thermal:sulfur",
+    "appliedenergistics2:monitor"
+]
+
+# Siempre unlockea minerales que son parte de entrega
+[[triggers]]
+mode = "all_of"
+description = "Crear automatización funcional"
+  [[triggers.conditions]]
+  type = "advancement"
+  advancement = "create:create/full_beacon"
+
+[cost]
+items = [
+    { item = "minecraft:crafting_table", count = 4 },
+    { item = "create:raw_zinc", count = 128 } # Si es parte de entrega, usa always_unlocked en etapa anterior
+]

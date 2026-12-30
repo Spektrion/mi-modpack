@@ -1,0 +1,13 @@
+name = "PlayTime Modpack"
+author = "Spektrion"
+version = "1.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "9ef6799d653cc7ba02ffc91051a04f105c9f2dc14e536869debb946a22959f3b"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

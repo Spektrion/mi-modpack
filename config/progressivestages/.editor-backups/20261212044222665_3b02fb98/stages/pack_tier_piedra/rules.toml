@@ -1,0 +1,9 @@
+[items]
+locked = [
+    # Herramientas y bloques básicos de piedra/hierro
+    "minecraft:stone_pickaxe",
+    "minecraft:cobblestone",
+    "minecraft:stone_sword",
+    "minecraft:stone_axe",
+    "minecraft:stone_hoe"
+]

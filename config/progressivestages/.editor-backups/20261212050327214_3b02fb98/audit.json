@@ -1,0 +1,1 @@
+{"transactionId":"20261212050327214_3b02fb98","actor":"3b02fb98-9791-3a11-be51-7a4a57dcf594","timestamp":1797051807323,"beforeRevision":19,"afterRevision":20,"changedFiles":["stages/pack_tier_hierro/rules.toml","stages/pack_tier_piedra/progression.toml","stages/pack_tier_piedra/rules.toml"],"committed":true,"explanation":"Committed"}

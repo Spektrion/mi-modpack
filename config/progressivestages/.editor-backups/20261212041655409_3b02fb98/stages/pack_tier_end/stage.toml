@@ -1,0 +1,33 @@
+[schema]
+version = 4
+
+[stage]
+id = "end"
+display_name = "Edad del End"
+description = "El End, MekaSuit y reactores avanzados."
+icon = "minecraft:end_crystal"
+dependency = ["mekanism_2"]
+category = "Progresión final"
+
+[items]
+locked = [
+    # Contenido que rompe la progresión
+    "mekanism:mekasuit_bodyarmor",
+    "mekanism:mekasuit_pants",
+    "mekanism:mekasuit_boots"
+]
+
+# Bloquea dimensiones si quieres restringir acceso
+[[triggers]]
+mode = "all_of"
+description = "Derrota al Wither y completa un faro"
+  [[triggers.conditions]]
+  type = "kill"
+  entity = "minecraft:wither"
+  count = 1
+  [[triggers.conditions]]
+  type = "advancement"
+  advancement = "minecraft:nether/create_full_beacon"
+
+[cost]
+items = ["minecraft:netherite_ingot:8", "mekanism:ingot_refined_obsidian:16", "ae2:engineering_processor:16"]

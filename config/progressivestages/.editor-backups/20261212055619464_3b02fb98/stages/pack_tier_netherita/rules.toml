@@ -1,0 +1,16 @@
+[items]
+# Hornos avanzados y herramientas de netherita
+locked = []
+allowed = []
+priority = 0
+
+[blocks]
+locked = []
+allowed = []
+
+[fluids]
+locked = []
+allowed = []
+
+[structures]
+locked_entry = []

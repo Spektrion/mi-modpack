@@ -1,0 +1,16 @@
+# Add grants, revokes, rewards, and challenges here.
+
+[cost]
+items = ["minecraft:cobblestone:64"]
+xp_levels = 0
+xp_points = 0
+cooldown = "2s"
+refund_percent = 0
+bypass_requirements = false
+
+[[grants]]
+id = "pack:tier_piedra/grant_mxjsea29"
+repeat = "once"
+scope = "server"
+priority = 0
+condition = { type = "advancement", id = "minecraft:story/root" }

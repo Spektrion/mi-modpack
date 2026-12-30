@@ -1,0 +1,11 @@
+{
+  "audioQuality": "studio",
+  "enableStageEffects": true,
+  "antiStrobe": false,
+  "beamQuality": "high",
+  "beamRenderDistance": 64,
+  "laserRenderIntensity": 1.0,
+  "enableFogParticles": true,
+  "particleDensityMultiplier": 1.0,
+  "enableLaserBeams": true
+}

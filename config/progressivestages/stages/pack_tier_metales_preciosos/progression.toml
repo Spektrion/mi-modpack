@@ -1,0 +1,7 @@
+[cost]
+items = ["minecraft:diamond:12", "minecraft:gold_ingot:12", "minecraft:iron_ingot:64", "minecraft:copper_ingot:128", "minecraft:carrot:64", "minecraft:potato:64"]
+xp_levels = 0
+xp_points = 0
+cooldown = "2s"
+refund_percent = 0
+bypass_requirements = false

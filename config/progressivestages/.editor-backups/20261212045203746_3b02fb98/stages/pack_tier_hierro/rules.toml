@@ -1,0 +1,10 @@
+[items]
+locked = ["minecraft:iron_pickaxe", "minecraft:iron_sword", "minecraft:iron_axe", "minecraft:stone_furnace", "minecraft:iron_helmet"]
+
+[blocks]
+locked = []
+allowed = []
+
+[fluids]
+locked = []
+allowed = []

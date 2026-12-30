@@ -1,0 +1,23 @@
+[schema]
+version = 4
+
+[stage]
+id = "end"
+display_name = "Edad del End"
+description = "El final del progreso. Abre el End y los objetos más poderosos del pack. Solo lo alcanzan quienes dominan la industria y han derrotado al Wither."
+icon = "minecraft:end_crystal"
+dependency = ["mekanism_2"]
+category = "Progresión final"
+dependencies = ["mekanism_2"]
+
+scope = "server"
+dependency_mode = "all"
+dependency_count = 1
+[display]
+x = 848
+y = 692
+
+[guide]
+how_to_unlock = "Hay que cumplir el logro «Beaconator» (un faro con la pirámide completa de cuatro niveles activa) y entregar perlas de ender, diamantes, lingotes de oro, esmeraldas, lingotes de hierro y una estrella del Nether. Como el faro también consume una estrella del Nether, hay que derrotar al Wither dos veces."
+next_steps = "Reúnan recursos con calma: ya deberían tener el Digital Miner de Mekanism para automatizar la minería de metales y gemas. Preparen el equipo, invoquen al Wither dos veces y construyan el faro. Después, entreguen los materiales desde el mapa de etapas y viajen al End."
+where_to_find = "La estrella del Nether la suelta el Wither, que se invoca con arena de almas y tres calaveras de esqueleto wither de las fortalezas del Nether.\nEl faro necesita una pirámide de 164 bloques de hierro, oro, esmeralda, diamante o netherita.\nLas perlas de ender las sueltan los endermen.\nLos diamantes están en las capas profundas. Las esmeraldas, en montañas y en comercio con aldeanos.\nEl Digital Miner ayuda a conseguir la mayor parte de los metales y las gemas."

@@ -1,0 +1,26 @@
+[schema]
+version = 4
+
+[stage]
+id = "pack_tier_metales_preciosos"
+display_name = "Edad de metales preciosos"
+description = "Oro, diamante, redstone y encantamiento: herramientas de oro y diamante, mesa de encantamiento y de desencantamiento."
+icon = "minecraft:diamond"
+dependencies = ["hierro"]
+priority = 0
+scope = "server"
+
+category = "Progresión principal"
+dependency_mode = "all"
+dependency_count = 1
+[display]
+frame = "task"
+reveal = "always"
+background = "minecraft:textures/gui/advancements/backgrounds/stone.png"
+x = 848
+y = 485
+
+[guide]
+how_to_unlock = "Entreguen grandes cantidades de hierro, cobre, carbón refinados y demás items."
+next_steps = "Desde aquí se abren dos caminos en paralelo: el Nether, con el tier de Netherita, y la era de Create. Pueden avanzar por los dos a la vez."
+where_to_find = "Los minerales refinados salen del horno. La mena de cobre es la más cercana a la superficie, y el hierro y el carbón se consiguen bajo tierra."

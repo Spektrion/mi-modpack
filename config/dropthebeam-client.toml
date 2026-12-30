@@ -1,0 +1,176 @@
+#Master switch of the mod's effects for you only: beams, lighting, screens, LEDs, particles, haze, sounds and voices.
+#Off: nothing of the mod is drawn or heard here; the blocks and the shows are unchanged for the other players.
+effects = true
+#Quality level. ULTRA: everything at its best. HIGH: the same look, a few lights and volume steps less.
+#MEDIUM and LOW give up features (light cones in the haze, visible haze) for integrated graphics.
+#Allowed Values: LOW, MEDIUM, HIGH, ULTRA
+quality = "HIGH"
+#Set once the quality level was picked from the graphics card on the first launch. Set it back to false
+#to pick it again; a level other than HIGH is never replaced.
+qualityDetected = true
+
+[beams]
+	#Draw laser beams.
+	enabled = true
+	#Glow around bright beams.
+	bloom = true
+	#Lit displays (sound meters, screens) glow and light the haze around them, like the beams.
+	#Off: drawn flat onto the image, without a halo.
+	displayGlow = true
+	#Draw the particle emitters' sparks, confetti, smoke, flames and glitter. Their number follows the quality level.
+	particles = true
+	#Fade beams softly where they enter blocks, instead of a hard cut.
+	depthFade = true
+	#Draw a sheet of light as one lit plane, back to a fan of beams only when seen edge-on. Off: always a fan of
+	#beams, as dense as the screen needs, much heavier when many sheets are on.
+	sheetPlanes = true
+	#Beams show in volume only inside haze zones, with swirls and forward scattering.
+	#Off: every beam is drawn at full visibility everywhere.
+	haze = true
+	#Visibility of a beam outside any haze, from 0 (invisible, as in clean air) to 1.
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	residual = 0.25
+	#Draw the haze itself, faintly lit, with its swirls. Needs the haze option.
+	hazeVolume = true
+
+[lighting]
+	#Brightness of the room lighting fixtures (LED, disco floor, mirror ball, projector, house light, black light)
+	#for this player only, from 0 (off) to 1. The shows are unchanged.
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	fixtureBrightness = 1.0
+	#Distance in blocks from the camera within which image projectors are drawn, with the picture they lay on
+	#the sky. They fade out over the last eighth of it. Larger values cost a little more with many projectors.
+	# Default: 512
+	# Range: 64 ~ 1024
+	projectorSkyRange = 512
+	#Draw the image projectors beyond the render distance, with the picture they lay on the sky, from the
+	#settings the server sends (within its own radius). Their light is not stopped by terrain this client
+	#does not have.
+	farFixtures = true
+	#Spots light the blocks and entities around them, in colour.
+	enabled = true
+	#Light stops at walls, using a grid of the blocks around the camera.
+	shadows = true
+	#Read the true colour and orientation of surfaces from the terrain and entity shaders.
+	#Off: both are estimated from the image, less accurately, and those shaders are left untouched (from the next restart).
+	capture = true
+
+[shaderpacks]
+	#With an Iris shaderpack, draw the beams through the pack, which adds its own bloom and fog,
+	#instead of over its image. Thinner and without the mod's HDR. Ignored for packs known to break it (Photon).
+	beamsThroughPack = false
+	#With an Iris shaderpack, steady the spots' light on the scene over a few frames, as the pack's anti-aliasing
+	#steadies its own image, and the depth the beams stop at. Off: both follow the pack's jittered depth and tremble on thin geometry.
+	steadyLight = true
+	#Render scale of the shaderpack's depth, for packs rendering at a reduced resolution.
+	#0: automatic (profile of known packs, then detection). Otherwise the scale itself, from 0.25 to 1.
+	# Default: 0.0
+	# Range: 0.0 ~ 1.0
+	depthScale = 0.0
+
+[music]
+	#Play the music of the mod's speakers. Off: they are silent here, the rest of the game is not.
+	enabled = true
+	#Volume of the mod's speakers, emitters and stage microphone for this player only, from 0 to 1, over the game's
+	#"Jukebox/Note Blocks" volume. Set with the headphones; nobody else hears a difference.
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	volume = 1.0
+	#The mod's music cut for this player, the volume kept for when it comes back (the headphones, crouching).
+	muted = false
+	#A SoundFont (.sf2, or .sf3 compressed) of your folder dropthebeam/soundfonts to play the music with, for you only: other players
+	#hear their own sounds. Empty: the resource pack's bank if there is one, else the mod's instruments.
+	soundfont = ""
+	#A sample library (SFZ) of your folder dropthebeam/sfz to play the music with, for you only: the name of its folder,
+	#which holds its index.json. Empty: the resource pack's library if there is one.
+	sfzLibrary = ""
+	#The speakers sound in the room around them: a hall rings, a room hung with wool sounds dull, outdoors
+	#only a faint slap. Measured from the blocks around each speaker.
+	reverb = true
+	#How much of the room is heard, from 0 to 2 (1: as measured).
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	reverbLevel = 1.0
+	#STANDARD: string sections and choirs lighter, notes under a kilohertz modelled at half the rate; at worst
+	#(64 sustained notes at once) about 6 % of a core. HIGH: every player and singer modelled, at the full rate,
+	#up to about 8 %. A song usually takes far less.
+	#Allowed Values: STANDARD, HIGH
+	synthQuality = "STANDARD"
+	#Advanced: a capture device that copies your sound output (Stereo Mix, a routing software's mix), for the
+	#"what I hear" light source to follow everything you hear, voice chat included. Never a microphone: it would
+	#hear your room. The sound stays on your computer. Empty: the game's own sounds are rebuilt instead.
+	#The command /dropthebeam capture lists the devices and chooses one.
+	captureDevice = ""
+	#Set once the notice about sending files to a server was shown: its administrator sees who sent each file.
+	uploadNoticeSeen = false
+
+	[music.voice]
+		#Stage microphones may use your microphone. It is opened only while you hold a stage microphone, a line on the
+		#screen says so, and your voice leaves your computer only while you talk. Off: your microphone is never opened.
+		capture = true
+		#At a stage microphone, your voice is sent only while the talk key is held. Off: an open microphone, sent
+		#whenever you speak loud enough to pass its noise gate.
+		pushToTalk = true
+		#At a stage microphone, you hear your own voice out of its speakers, as on a stage. It comes a moment after you
+		#speak (the sound card's delay): turn this off if that bothers you. The others hear you either way.
+		monitor = true
+		#Under Windows, stage voices are captured and played by Windows' own audio interface, outside the game's sound
+		#engine: about a tenth of a second less from mouth to ear. Off, or elsewhere: the game's sound engine, as the music.
+		direct = true
+		#The capture device stage microphones use, by its name. Empty: your system's default microphone.
+		device = ""
+
+[webcam]
+	#Screens may use your webcam. It is opened only after you ask to be shown in a screen's interface, a line on the
+	#screen says so as long as it is open, and it closes when you stop, walk away or leave. Off: your webcam is never opened.
+	capture = true
+	#Show the other players' webcams on screens. Off: those screens say so, and nothing of them is received.
+	view = true
+	#Largest side of the pictures of your webcam you send, in pixels, within what the server allows.
+	# Default: 640
+	# Range: 160 ~ 1280
+	width = 640
+	#Pictures a second of your webcam you send, within what the server allows.
+	# Default: 15
+	# Range: 1 ~ 30
+	fps = 15
+	#Quality of the pictures of your webcam you send, in percent, within what the server allows: lower weighs less
+	#on your connection and on the other players'.
+	# Default: 60
+	# Range: 10 ~ 100
+	quality = 60
+
+[screens]
+	#Screens show what camera blocks see: the world is drawn again from each camera, one per frame in turn.
+	#Off: camera entries stay dark, at no cost.
+	cameraView = true
+	#Under a shaderpack, the camera is seen through your pack, at the window's size: it costs more, and a temporal
+	#pack (such as Photon) can make it grainy. Off: no camera view while a shaderpack is on.
+	cameraUnderPack = true
+	#Pictures per second of each camera.
+	# Default: 20
+	# Range: 5 ~ 60
+	cameraRate = 20
+	#Pictures per second of each camera under a shaderpack, where each costs a whole frame of the pack.
+	# Default: 12
+	# Range: 5 ~ 60
+	cameraRateUnderPack = 12
+	#Height of a camera's picture in pixels, without a shaderpack; its width follows the screen's shape.
+	# Default: 360
+	# Range: 180 ~ 1080
+	cameraHeight = 360
+	#Read videos, their sound and the webcam through Windows' media decoder. Off: only Motion JPEG AVI videos play,
+	#through the mod's own player, and the webcam is unavailable.
+	windowsDecoder = true
+
+[accessibility]
+	#For players sensitive to flashing lights: strobes, colour changes and every pulsing effect stay at
+	#3 per second or less, and strobes swell softly instead of flashing.
+	photosensitive = false
+
+[tools]
+	#While you hold the aiming tool, outline the selected spots and draw a line from each to the point under the
+	#crosshair. Off: nothing is drawn, the tool works the same.
+	aimPreview = true

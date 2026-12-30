@@ -1,0 +1,28 @@
+[schema]
+version = 4
+
+[stage]
+id = "hierro"
+display_name = "Edad de Hierro"
+description = "Herramientas, armadura y utensilios de hierro."
+icon = "minecraft:iron_pickaxe"
+dependency = ["piedra"]
+category = "Progresión principal"
+scope = "team"
+
+[items]
+locked = [
+    # Herramientas y armadura de hierro
+    "minecraft:iron_pickaxe",
+    "minecraft:iron_sword",
+    "minecraft:iron_axe",
+    "minecraft:stone_furnace",
+    "minecraft:cobblestone",
+    "minecraft:iron_helmet"
+]
+
+[cost]
+items = [
+    { item = "minecraft:cobblestone", count = 64 },
+    { item = "minecraft:iron_ingot", count = 16 }
+]

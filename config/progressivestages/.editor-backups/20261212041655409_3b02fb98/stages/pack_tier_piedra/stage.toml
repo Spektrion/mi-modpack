@@ -1,0 +1,28 @@
+[schema]
+version = 4
+
+[stage]
+id = "piedra"
+display_name = "Tier de Piedra"
+description = "Herramientas, armadura y utensilios de piedra."
+icon = "minecraft:stone_pickaxe"
+dependency = ["tier0"]  # Depende de tier0
+category = "Progresión principal"
+scope = "team"
+
+[items]
+locked = [
+    # Herramientas y bloques básicos de piedra/hierro
+    "minecraft:stone_pickaxe",
+    "minecraft:cobblestone",
+    "minecraft:stone_sword",
+    "minecraft:stone_axe",
+    "minecraft:stone_hoe"
+]
+
+[cost]
+items = [
+    { item = "minecraft:oak_log", count = 32 },
+    { item = "minecraft:stick", count = 64 },
+    { item = "minecraft:crafting_table", count = 1 }
+]

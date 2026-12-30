@@ -1,0 +1,16 @@
+[schema]
+version = 4
+
+[stage]
+id = "end"
+display_name = "Edad del End"
+description = "El End, MekaSuit y reactores avanzados."
+icon = "minecraft:end_crystal"
+dependency = ["mekanism_2"]
+category = "Progresión final"
+dependencies = ["mekanism_2"]
+
+scope = "server"
+[display]
+x = 849
+y = 692

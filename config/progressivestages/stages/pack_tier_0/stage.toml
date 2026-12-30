@@ -1,0 +1,20 @@
+[schema]
+version = 4
+
+[stage]
+id = "tier0"
+display_name = "Edad Primitiva"
+description = "Tier default desbloquea madera y todo lo que no\nafecta la progresión."
+icon = "minecraft:book"
+category = "Requisitos base"
+scope = "server"
+always_unlocked = true
+
+[display]
+x = 848
+y = 281
+
+[guide]
+how_to_unlock = "Desbloqueado al fabricar una mesa de crafteo. En caso de no tener la etapa avisar al admin."
+next_steps = "El primer paso es comenzar desbloqueando el tier de piedra."
+where_to_find = "{stage_requirements}"

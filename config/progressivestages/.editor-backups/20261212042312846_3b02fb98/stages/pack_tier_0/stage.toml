@@ -1,0 +1,15 @@
+[schema]
+version = 4
+
+[stage]
+id = "tier0"
+display_name = "Herramientas y Librerías"
+description = "Mods de utilidad, decoración y rendimiento."
+icon = "minecraft:book"
+category = "Requisitos base"
+scope = "server"
+always_unlocked = true
+
+[display]
+x = 846
+y = 263

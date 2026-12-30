@@ -1,0 +1,15 @@
+[schema]
+version = 4
+
+[stage]
+id = "create"
+display_name = "Edad de Create"
+description = "Automatización, aviación y transporte con Create."
+icon = "create:cogwheel"
+category = "Progresión principal"
+dependencies = []
+
+scope = "server"
+[display]
+x = 850
+y = 555

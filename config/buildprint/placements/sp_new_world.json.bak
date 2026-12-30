@@ -1,0 +1,146 @@
+[
+  {
+    "file": "/home/spek/.sklauncher/instances/1-21-1-modded/schematics/The Iron Quasar v2.litematic",
+    "name": "The Iron Quasar v2",
+    "dimension": "minecraft:overworld",
+    "originX": 683,
+    "originY": 113,
+    "originZ": -948,
+    "rotation": "NONE",
+    "mirror": "NONE",
+    "visible": false,
+    "showFilter": "ALL",
+    "showCustom": 0,
+    "sliceEnabled": false,
+    "sliceAxis": "Y",
+    "sliceLevel": 0,
+    "sliceThickness": 1,
+    "focusOnly": false,
+    "ignoreAir": false,
+    "groupFolded": false,
+    "worldFingerprint": {
+      "v": 1,
+      "samples": [
+        {
+          "cx": 42,
+          "cz": -60,
+          "dim": "minecraft:overworld",
+          "floor": -64,
+          "hash": "2e69ce0ad0f21795"
+        },
+        {
+          "cx": 44,
+          "cz": -57,
+          "dim": "minecraft:overworld",
+          "floor": -64,
+          "hash": "ec9ab6a63ca688d3"
+        },
+        {
+          "cx": 42,
+          "cz": -57,
+          "dim": "minecraft:overworld",
+          "floor": -64,
+          "hash": "cfb84d4517f3115a"
+        },
+        {
+          "cx": 44,
+          "cz": -60,
+          "dim": "minecraft:overworld",
+          "floor": -64,
+          "hash": "53235cdfe5f2a09b"
+        },
+        {
+          "cx": 43,
+          "cz": -59,
+          "dim": "minecraft:overworld",
+          "floor": -64,
+          "hash": "4d252ff0d9ef3010"
+        },
+        {
+          "cx": 43,
+          "cz": -60,
+          "dim": "minecraft:overworld",
+          "floor": -64,
+          "hash": "82643cf959819510"
+        },
+        {
+          "cx": 43,
+          "cz": -57,
+          "dim": "minecraft:overworld",
+          "floor": -64,
+          "hash": "d6ea6c284c072a3f"
+        },
+        {
+          "cx": 42,
+          "cz": -59,
+          "dim": "minecraft:overworld",
+          "floor": -64,
+          "hash": "3e2c8686a9ed4857"
+        },
+        {
+          "cx": 44,
+          "cz": -59,
+          "dim": "minecraft:overworld",
+          "floor": -64,
+          "hash": "daa61727c517ab00"
+        }
+      ]
+    },
+    "worldSign": {
+      "seed": -8084941989713230289,
+      "flat": false,
+      "seaLevel": 63,
+      "age": 115682,
+      "ageAt": 1798355616,
+      "spawn": "0,81,0"
+    },
+    "worldSignConfirmed": false,
+    "record": {
+      "startedAt": 1798355623557,
+      "lastActiveAt": 1798355661549,
+      "activeMillis": 88000,
+      "sittings": 1,
+      "byHand": 1,
+      "byPrinter": 0,
+      "byPaste": 8856,
+      "blocks": {
+        "minecraft:lever": 1,
+        "minecraft:scaffolding": 444,
+        "minecraft:iron_block": 1895,
+        "minecraft:white_glazed_terracotta": 58,
+        "minecraft:composter": 28,
+        "minecraft:redstone_wire": 124,
+        "minecraft:activator_rail": 152,
+        "minecraft:stone_button": 28,
+        "minecraft:soul_sand": 28,
+        "minecraft:comparator": 32,
+        "minecraft:water": 151,
+        "minecraft:iron_trapdoor": 84,
+        "minecraft:hopper": 35,
+        "minecraft:target": 8,
+        "minecraft:smooth_stone_slab": 240,
+        "minecraft:glowstone": 32,
+        "minecraft:white_stained_glass": 3719,
+        "minecraft:note_block": 1,
+        "minecraft:oak_wall_sign": 93,
+        "minecraft:oak_fence_gate": 28,
+        "minecraft:repeater": 86,
+        "minecraft:observer": 95,
+        "minecraft:tripwire_hook": 64,
+        "minecraft:oak_leaves": 28,
+        "minecraft:piston_head": 39,
+        "minecraft:tripwire": 160,
+        "minecraft:piston": 2,
+        "minecraft:bubble_column": 504,
+        "minecraft:dropper": 52,
+        "minecraft:redstone_block": 41,
+        "minecraft:lava": 9,
+        "minecraft:sticky_piston": 112,
+        "minecraft:light_blue_wool": 3,
+        "minecraft:chest": 28,
+        "minecraft:slime_block": 285,
+        "minecraft:white_bed": 168
+      }
+    }
+  }
+]

@@ -1,0 +1,119 @@
+[midi]
+	#Who may send songs (MIDI or audio files) from their computer to the world's library.
+	#Allowed Values: ALL, OPERATORS, DISABLED
+	uploads = "OPERATORS"
+	#Largest MIDI file a player may send, in kilobytes.
+	# Default: 256
+	# Range: 16 ~ 1024
+	maxUploadKb = 256
+	#Most MIDI files one player may add to the world's library.
+	# Default: 20
+	# Range: 1 ~ 1000
+	maxFilesPerPlayer = 20
+	#Who may save a song composed at a composition station into the world's library.
+	#Separate from sending files: a composed song is already bounded by the editor.
+	#Allowed Values: ALL, OPERATORS, DISABLED
+	compositions = "ALL"
+	#How long after the server's instant every player hears a note, in milliseconds: a margin for orders sent
+	#without notice (pause, stop) on slow connections. The same for every player, so they all hear together.
+	# Default: 100
+	# Range: 50 ~ 250
+	musicDelayMs = 100
+
+[features]
+	#Master switch of the mod's effects for every player: beams, lighting, screens, LEDs, particles, haze, sounds and
+	#voices. Off: nothing of the mod is drawn or heard; blocks and their settings stay as they are.
+	effects = true
+	#Each block of the mod belongs to the player who placed it: only they, the players they invite and the admins
+	#may open, link or break it, or take its items. Off: everyone uses every block.
+	protectBlocks = true
+	#The stage microphone: a player's voice played through the mod's speakers.
+	stageMicrophone = true
+	#Images sent by players and shown on screens.
+	importedImages = true
+	#Cameras whose view is shown on screens.
+	cameraView = true
+	#Audio files (MP3, OGG, WAV) sent by players and played by turntables.
+	importedAudio = true
+	#Largest image a player may send, in kilobytes.
+	# Default: 512
+	# Range: 16 ~ 4096
+	maxImageKb = 512
+	#Longest side of an image sent, in pixels: its width in landscape, its height in portrait.
+	# Default: 2048
+	# Range: 256 ~ 4096
+	maxImageLongSide = 2048
+	#Shortest side of an image sent, in pixels.
+	# Default: 1152
+	# Range: 144 ~ 4096
+	maxImageShortSide = 1152
+	#Largest audio file a player may send, in kilobytes.
+	# Default: 32768
+	# Range: 256 ~ 131072
+	maxAudioKb = 32768
+	#Longest audio file a turntable plays, in minutes.
+	# Default: 15
+	# Range: 1 ~ 60
+	maxAudioMinutes = 15
+	#Screens one player may have showing at once.
+	# Default: 4
+	# Range: 0 ~ 64
+	screensPerPlayer = 4
+	#Screens showing at once in the whole world.
+	# Default: 16
+	# Range: 0 ~ 256
+	screens = 16
+	#Cameras one player may have filming at once.
+	# Default: 1
+	# Range: 0 ~ 16
+	camerasPerPlayer = 1
+	#Cameras filming at once in the whole world. Each one costs every player who sees its screen a render of the world.
+	# Default: 4
+	# Range: 0 ~ 64
+	cameras = 4
+	#Highest bit rate of the stage microphone's voice, in kilobits per second: 64 is 16 kHz, 32 is 8 kHz.
+	# Default: 64
+	# Range: 32 ~ 64
+	voiceKbps = 64
+	#Plays the recordings of the instrument pack's sample libraries (SFZ) in mono for every player: half the memory, for
+	#small configurations. Off: their stereo is kept.
+	sfzMono = false
+	#Video files (MP4, WebM, Motion JPEG AVI) sent by players and played on screens.
+	importedVideo = true
+	#Largest video a player may send, in megabytes. Every player who sees the screen downloads it once.
+	# Default: 64
+	# Range: 1 ~ 500
+	maxVideoMb = 64
+	#Longest video a screen plays, in minutes.
+	# Default: 15
+	# Range: 1 ~ 120
+	maxVideoMinutes = 15
+	#Most videos one player may add to the world's library.
+	# Default: 5
+	# Range: 1 ~ 100
+	maxVideosPerPlayer = 5
+	#Webcams shown on screens: a player who asks for it is seen live on a screen by the players near it.
+	#The pictures pass through the server, which keeps none.
+	webcam = true
+	#Largest side of a webcam's picture, in pixels. Each player sets theirs up to this.
+	# Default: 640
+	# Range: 160 ~ 1280
+	webcamWidth = 640
+	#Most pictures a second of a webcam. Each player sets theirs up to this.
+	# Default: 15
+	# Range: 1 ~ 30
+	webcamFps = 15
+	#Highest quality of a webcam's pictures, in percent: what weighs on the network with the size and the rate.
+	#640 pixels at 15 a second and 60 percent is some 250 kilobytes a second for each player watching.
+	# Default: 60
+	# Range: 10 ~ 100
+	webcamQuality = 60
+	#Webcams shown at once in the whole world.
+	# Default: 2
+	# Range: 0 ~ 16
+	webcams = 2
+	#Distance in blocks within which players see the image projectors whose chunk they do not have, with the
+	#picture they lay on the sky. The server sends a projector's settings once, then only its changes. 0: off.
+	# Default: 512
+	# Range: 0 ~ 1024
+	farFixtureRadius = 512

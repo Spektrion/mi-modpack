@@ -1,0 +1,57 @@
+{
+  "New World": {
+    "last": "sp:New World",
+    "saves": {
+      "sp:New World": {
+        "id": "c57cf8ed-ae3c-4675-afa0-36bec42e5e4a",
+        "seed": -2608847811091759324,
+        "firstSeen": 1798354855
+      }
+    }
+  },
+  "Mundo nuevo": {
+    "last": "sp:Mundo nuevo:acf14ca9",
+    "saves": {
+      "sp:Mundo nuevo": {
+        "id": "c5bf8e02-a9d4-4500-a4af-7839889ba72e",
+        "seed": 7719551060731116003,
+        "firstSeen": 1798356195
+      },
+      "sp:Mundo nuevo:8ad71fcb": {
+        "id": "8ad71fcb-6250-42e7-925b-a09fafb75443",
+        "seed": 5245190438249928331,
+        "firstSeen": 1798386452
+      },
+      "sp:Mundo nuevo:8894ce3d": {
+        "id": "8894ce3d-1981-472e-94d1-a04ec9cf4756",
+        "seed": 4461945107521626215,
+        "firstSeen": 1798386697
+      },
+      "sp:Mundo nuevo:2cca4a28": {
+        "id": "2cca4a28-4e53-41c4-a416-095c95045212",
+        "seed": 7376473953606093489,
+        "firstSeen": 1798387412
+      },
+      "sp:Mundo nuevo:090270cc": {
+        "id": "090270cc-7230-44cc-8573-2c60b0961c02",
+        "seed": -8797766341556143582,
+        "firstSeen": 1798476692
+      },
+      "sp:Mundo nuevo:acf14ca9": {
+        "id": "acf14ca9-8e57-4ddf-bb2e-a8c716e8c8dc",
+        "seed": 8013643172030260092,
+        "firstSeen": 1798490375
+      }
+    }
+  },
+  "Mundo nuevo (1)": {
+    "last": "sp:Mundo nuevo (1)",
+    "saves": {
+      "sp:Mundo nuevo (1)": {
+        "id": "cf916225-af5a-48b6-b099-e8926f4f5516",
+        "seed": -2027064704199931702,
+        "firstSeen": 1798486145
+      }
+    }
+  }
+}

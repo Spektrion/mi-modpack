@@ -1,0 +1,15 @@
+mute-on-alt-tab: false
+default-render-distance: 96
+default-default-display-volume: 0.5
+displays-enabled: true
+ytdlp-cookies-from-browser: none
+ytdlp-proxy: ''
+use-hw-accel: true
+unshaded-displays: true
+audio-acoustics: ultra
+audio-output-profile: headphones
+audio-normalization: true
+new-display-volume: 0.25
+new-display-quality: 1080
+display-distance-chunks: 0
+max-active-displays: 0

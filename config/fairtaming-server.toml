@@ -1,0 +1,8 @@
+#When true, courtship progress survives a brief slip out of pack.
+enabled = true
+#Seconds the dragon must stay out of pack before one stage is lost. A step, a stare flicker, or one meal does not count.
+# Default: 10.0
+# Range: 0.0 ~ 120.0
+graceSeconds = 10.0
+#Lose one stage when the grace window runs out. Turn this off to wipe the whole courtship after the grace window, which is still slower than FAUNA.
+dropOneStage = true

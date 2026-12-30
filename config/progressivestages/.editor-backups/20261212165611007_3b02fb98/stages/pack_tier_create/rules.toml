@@ -1,0 +1,107 @@
+[items]
+always_unlocked = []
+locked = []
+
+[[rules]]
+id = "create/rule_mxk0f585"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["mod:create"]
+
+[[rules]]
+id = "create/rule_mxk0gaql"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["mod:civilian_aviation"]
+
+[[rules]]
+id = "create/rule_mxk0gwio"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["mod:immersive_aircraft"]
+
+[[rules]]
+id = "create/rule_mxk0hqoj"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["mod:copycats"]
+
+[[rules]]
+id = "create/rule_mxk0hyaj"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["mod:create_connected"]
+
+[[rules]]
+id = "create/rule_mxk0ig5h"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["mod:createaddition"]
+
+[[rules]]
+id = "create/rule_mxk0ito3"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["mod:createoreexcavation"]
+
+[[rules]]
+id = "create/rule_mxk0j1wg"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["mod:railways"]
+
+[[rules]]
+id = "create/rule_mxk0jmfd"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:enchanted_golden_apple"]
+
+[[rules]]
+id = "create/rule_mxk0kdz4"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["mod:solarflux"]
+
+[[rules]]
+id = "create/rule_mxknka21"
+effect = "unlock"
+stage_state = "owned"
+priority = 100
+action = "access"
+targets.items = ["id:create:raw_zinc"]
+
+[[rules]]
+id = "create/rule_mxknkrmn"
+effect = "unlock"
+stage_state = "owned"
+priority = 100
+action = "access"
+targets.items = ["id:create:zinc_ore"]
+
+[[rules]]
+id = "create/rule_mxknl5jl"
+effect = "unlock"
+stage_state = "owned"
+priority = 100
+action = "access"
+targets.items = ["id:create:deepslate_zinc_ore"]

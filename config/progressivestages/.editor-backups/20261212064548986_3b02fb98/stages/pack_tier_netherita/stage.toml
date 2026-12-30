@@ -1,0 +1,14 @@
+[schema]
+version = 4
+
+[stage]
+id = "netherita"
+display_name = "Edad de Netherita"
+description = "Hornos avanzados de Iron Furnaces."
+icon = "minecraft:netherite_ingot"
+category = "Progresión principal"
+
+scope = "server"
+[display]
+x = 1047
+y = 555

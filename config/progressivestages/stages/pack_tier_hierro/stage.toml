@@ -1,0 +1,23 @@
+[schema]
+version = 4
+
+[stage]
+id = "hierro"
+display_name = "Edad de Hierro"
+description = "Herramientas, armadura y utensilios de hierro: cubo, tijeras, escudo, yunque y horno de hierro."
+icon = "minecraft:iron_ingot"
+dependency = ["piedra"]
+category = "Progresión principal"
+scope = "server"
+dependencies = ["piedra"]
+
+dependency_mode = "all"
+dependency_count = 1
+[display]
+x = 848
+y = 415
+
+[guide]
+how_to_unlock = "Entreguen los materiales de piedra, madera, carbón y lingotes de hierro que pide la etapa."
+next_steps = "Con equipo de hierro pueden explorar cuevas con más seguridad. Reúnan hierro, cobre y carbón para pasar a los metales preciosos."
+where_to_find = "El hierro está en cuevas y bajo tierra: fundan la mena en el horno. El cobre y el carbón se encuentran en las mismas cuevas."

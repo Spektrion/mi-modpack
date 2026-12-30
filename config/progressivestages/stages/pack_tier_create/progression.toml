@@ -1,0 +1,24 @@
+
+
+[cost]
+items = ["minecraft:iron_ingot:256", "minecraft:gold_ingot:64", "minecraft:diamond:24", "minecraft:emerald:64", "create:raw_zinc:32"]
+xp_levels = 0
+xp_points = 0
+cooldown = "2s"
+refund_percent = 0
+bypass_requirements = false
+
+[[grants]]
+id = "create/grant_mxk0p6y5"
+repeat = "once"
+scope = "server"
+priority = 0
+condition = { type = "advancement", id = "story/enchant_item" }
+
+[rewards]
+items = ["minecraft:diamond:32"]
+effects = []
+commands = []
+xp_levels = 0
+xp_points = 0
+teleport = ""

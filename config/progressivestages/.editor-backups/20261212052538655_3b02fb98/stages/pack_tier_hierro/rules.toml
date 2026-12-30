@@ -1,0 +1,146 @@
+[items]
+locked = []
+
+[blocks]
+locked = []
+allowed = []
+
+[fluids]
+locked = []
+allowed = []
+
+[[rules]]
+id = "hierro/rule_mxjy3k75"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:iron_sword"]
+
+[[rules]]
+id = "hierro/rule_mxjy4h8r"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:iron_pickaxe"]
+
+[[rules]]
+id = "hierro/rule_mxjy5dho"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:iron_axe"]
+
+[[rules]]
+id = "hierro/rule_mxjy5ofb"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:iron_hoe"]
+
+[[rules]]
+id = "hierro/rule_mxjy62xi"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:iron_shovel"]
+
+[[rules]]
+id = "hierro/rule_mxjy87ys"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:iron_spear"]
+
+[[rules]]
+id = "hierro/rule_mxjy8eig"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:blast_furnace"]
+
+[[rules]]
+id = "hierro/rule_mxjy8mu3"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:anvil"]
+
+[[rules]]
+id = "hierro/rule_mxjydccg"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:smoker"]
+
+[[rules]]
+id = "hierro/rule_mxjydsop"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:brewing_stand"]
+
+[[rules]]
+id = "hierro/rule_mxjye8aj"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:grindstone"]
+
+[[rules]]
+id = "hierro/rule_mxjyeizb"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:cartography_table"]
+
+[[rules]]
+id = "hierro/rule_mxjyevo3"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:fletching_table"]
+
+[[rules]]
+id = "hierro/rule_mxjyf9lp"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:smithing_table"]
+
+[[rules]]
+id = "hierro/rule_mxjyfjr8"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:stonecutter"]
+
+[[rules]]
+id = "hierro/rule_mxjyft8v"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:loom"]
+
+[[rules]]
+id = "hierro/rule_mxjym947"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:bucket"]

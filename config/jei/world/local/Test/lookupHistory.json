@@ -1,0 +1,7 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"ae2:quartz_bricks"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"ae2:certus_quartz_crystal"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"ae2:cell_component_1k"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"ae2:item_storage_cell_1k"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

@@ -1,0 +1,24 @@
+[schema]
+version = 4
+
+[stage]
+id = "netherita"
+display_name = "Edad de Netherita"
+description = "Hornos avanzados de Iron Furnaces."
+icon = "minecraft:netherite_ingot"
+dependency = ["metalespreciosos"]
+category = "Progresión principal"
+
+[items]
+locked = [
+    # Hornos avanzados y herramientas de netherita
+    "create:furnace",
+    "ironfurnaces:obsidian_furnace",
+    "minecraft:netherite_boots"
+]
+
+[requirements]
+items = [
+    { item = "minecraft:gold_ingot", count = 64 },
+    { item = "minecraft:diamond", count = 24 }
+]

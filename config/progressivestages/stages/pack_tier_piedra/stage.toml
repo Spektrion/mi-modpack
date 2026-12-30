@@ -1,0 +1,21 @@
+[schema]
+version = 4
+
+[stage]
+id = "piedra"
+display_name = "Edad de Piedra"
+description = "Primer paso del progreso: herramientas de piedra, hornos y mesas básicas."
+icon = "minecraft:stone"
+dependency = ["tier0"]  # Depende de tier0
+category = "Progresión principal"
+scope = "server"
+dependencies = ["tier0"]
+
+[display]
+x = 848
+y = 349
+
+[guide]
+how_to_unlock = "Compren la etapa desde el mapa de etapas (/stage) entregando los materiales básicos: {stage_requirements}."
+next_steps = "Fabriquen herramientas de piedra y un horno. Fundan hierro y reúnan lo necesario para el siguiente tier."
+where_to_find = "Los palos salen de cualquier tablón. El adoquín, de picar piedra con un pico de madera. El carbón está en las vetas de las cuevas y laderas."

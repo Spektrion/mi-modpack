@@ -1,0 +1,204 @@
+[items]
+locked = []
+allowed = []
+priority = 0
+
+[blocks]
+locked = []
+allowed = []
+
+[fluids]
+locked = []
+allowed = []
+
+[[rules]]
+id = "pack_tier_metales_preciosos/rule_mxjyomq2"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:diamond_sword"]
+
+[[rules]]
+id = "pack_tier_metales_preciosos/rule_mxjyvqo3"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:diamond_pickaxe"]
+
+[[rules]]
+id = "pack_tier_metales_preciosos/rule_mxjyw8fe"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:diamond_axe"]
+
+[[rules]]
+id = "pack_tier_metales_preciosos/rule_mxjyxzb8"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:diamond_hoe"]
+
+[[rules]]
+id = "pack_tier_metales_preciosos/rule_mxjyxeiw"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:diamond_shovel"]
+
+[[rules]]
+id = "pack_tier_metales_preciosos/rule_mxjyy7p6"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:diamond_spear"]
+
+[[rules]]
+id = "pack_tier_metales_preciosos/rule_mxjzn92h"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:diamond_helmet"]
+
+[[rules]]
+id = "pack_tier_metales_preciosos/rule_mxjznf57"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:diamond_chestplate"]
+
+[[rules]]
+id = "pack_tier_metales_preciosos/rule_mxjznjpa"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:diamond_leggings"]
+
+[[rules]]
+id = "pack_tier_metales_preciosos/rule_mxjznpx8"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:diamond_boots"]
+
+[[rules]]
+id = "pack_tier_metales_preciosos/rule_mxjzob5d"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:golden_sword"]
+
+[[rules]]
+id = "pack_tier_metales_preciosos/rule_mxjzpabx"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:golden_pickaxe"]
+
+[[rules]]
+id = "pack_tier_metales_preciosos/rule_mxjzpg49"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:golden_axe"]
+
+[[rules]]
+id = "pack_tier_metales_preciosos/rule_mxjzppv9"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:golden_hoe"]
+
+[[rules]]
+id = "pack_tier_metales_preciosos/rule_mxjzpuig"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:golden_shovel"]
+
+[[rules]]
+id = "pack_tier_metales_preciosos/rule_mxjzpzme"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:golden_spear"]
+
+[[rules]]
+id = "pack_tier_metales_preciosos/rule_mxjzq7g6"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:golden_helmet"]
+
+[[rules]]
+id = "pack_tier_metales_preciosos/rule_mxjzqflx"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:golden_chestplate"]
+
+[[rules]]
+id = "pack_tier_metales_preciosos/rule_mxjzqngr"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:golden_leggings"]
+
+[[rules]]
+id = "pack_tier_metales_preciosos/rule_mxjzqqnb"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:golden_boots"]
+
+[[rules]]
+id = "pack_tier_metales_preciosos/rule_mxjzqwuj"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:enchanting_table"]
+
+[[rules]]
+id = "pack_tier_metales_preciosos/rule_mxjzr1q5"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:disenchanting_table:disenchanting_table"]
+
+[[rules]]
+id = "pack_tier_metales_preciosos/rule_mxjzr72q"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:uncraftingtable76:uncraftingtable"]
+
+[[rules]]
+id = "pack_tier_metales_preciosos/rule_mxjzvayl"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "break"
+targets.blocks = ["tag:minecraft:redstone_ores"]

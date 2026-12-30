@@ -1,0 +1,17 @@
+[items]
+locked = [
+    # Hornos avanzados y herramientas de netherita
+    "create:furnace",
+    "ironfurnaces:obsidian_furnace",
+    "minecraft:netherite_boots"
+]
+allowed = []
+priority = 0
+
+[blocks]
+locked = []
+allowed = []
+
+[fluids]
+locked = []
+allowed = []

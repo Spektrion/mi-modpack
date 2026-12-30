@@ -1,0 +1,23 @@
+[schema]
+version = 4
+
+[stage]
+id = "mekanism_2"
+display_name = "Edad de Mekanism y AE2"
+description = "Alta tecnología: Mekanism con sus módulos, AE2 y Applied Mekanistics."
+icon = "mekanism:digital_miner"
+dependency = ["create"]
+category = "Progresión principal"
+dependencies = ["create"]
+
+scope = "server"
+dependency_mode = "all"
+dependency_count = 1
+[display]
+x = 848
+y = 623
+
+[guide]
+how_to_unlock = "Hace falta tener las etapas de Create y de Netherita. Cumplan los logros de encantar un ítem y conseguir una vara de blaze, y entreguen latón, mecanismos de precisión, varas de blaze, perlas de ender y netherita."
+next_steps = "Monten su industria con Mekanism y su red de almacenamiento con AE2. La última meta es la etapa del End."
+where_to_find = "El latón y los mecanismos de precisión se fabrican con Create. Las varas de blaze, en fortalezas del Nether."

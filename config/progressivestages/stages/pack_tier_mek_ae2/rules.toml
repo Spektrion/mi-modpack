@@ -1,0 +1,61 @@
+[items]
+locked = []
+
+allowed = []
+priority = 0
+
+[blocks]
+locked = []
+allowed = []
+
+[fluids]
+locked = []
+allowed = []
+
+[[rules]]
+id = "mekanism_2/rule_mxk125jh"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["mod:mekanism"]
+
+[[rules]]
+id = "mekanism_2/rule_mxk12kna"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["mod:mekanismadditions"]
+
+[[rules]]
+id = "mekanism_2/rule_mxk12rsm"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["mod:mekanismgenerators"]
+
+[[rules]]
+id = "mekanism_2/rule_mxk13bnj"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["mod:mekanismtools"]
+
+[[rules]]
+id = "mekanism_2/rule_mxk13neb"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["mod:ae2"]
+
+[[rules]]
+id = "mekanism_2/rule_mxk13to8"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["mod:appmek"]

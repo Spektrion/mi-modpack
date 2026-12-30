@@ -1,0 +1,74 @@
+[items]
+locked = []
+
+[[rules]]
+id = "create/rule_mxk0f585"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["mod:create"]
+
+[[rules]]
+id = "create/rule_mxk0gaql"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["mod:civilian_aviation"]
+
+[[rules]]
+id = "create/rule_mxk0gwio"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["mod:immersive_aircraft"]
+
+[[rules]]
+id = "create/rule_mxk0hqoj"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["mod:copycats"]
+
+[[rules]]
+id = "create/rule_mxk0hyaj"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["mod:create_connected"]
+
+[[rules]]
+id = "create/rule_mxk0ig5h"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["mod:createaddition"]
+
+[[rules]]
+id = "create/rule_mxk0ito3"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["mod:createoreexcavation"]
+
+[[rules]]
+id = "create/rule_mxk0j1wg"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["mod:railways"]
+
+[[rules]]
+id = "create/rule_mxk0jmfd"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:enchanted_golden_apple"]

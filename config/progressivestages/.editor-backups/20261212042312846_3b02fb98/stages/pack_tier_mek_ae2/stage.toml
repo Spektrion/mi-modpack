@@ -1,0 +1,15 @@
+[schema]
+version = 4
+
+[stage]
+id = "mekanism_2"
+display_name = "Edad de Mekanism y AE2"
+description = "Generación, procesamiento avanzado y almacenamiento."
+icon = "mekanism:generator"
+dependency = ["create"]
+category = "Progresión principal"
+dependencies = ["create", "end"]
+
+[display]
+x = 854
+y = 712

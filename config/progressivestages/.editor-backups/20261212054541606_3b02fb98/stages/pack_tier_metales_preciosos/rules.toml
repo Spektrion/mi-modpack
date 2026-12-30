@@ -1,0 +1,60 @@
+[items]
+locked = []
+allowed = []
+priority = 0
+
+[blocks]
+locked = []
+allowed = []
+
+[fluids]
+locked = []
+allowed = []
+
+[[rules]]
+id = "pack_tier_metales_preciosos/rule_mxjyomq2"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:diamond_sword"]
+
+[[rules]]
+id = "pack_tier_metales_preciosos/rule_mxjyvqo3"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:diamond_pickaxe"]
+
+[[rules]]
+id = "pack_tier_metales_preciosos/rule_mxjyw8fe"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:diamond_axe"]
+
+[[rules]]
+id = "pack_tier_metales_preciosos/rule_mxjyxzb8"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:diamond_hoe"]
+
+[[rules]]
+id = "pack_tier_metales_preciosos/rule_mxjyxeiw"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:diamond_shovel"]
+
+[[rules]]
+id = "pack_tier_metales_preciosos/rule_mxjyy7p6"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:diamond_spear"]

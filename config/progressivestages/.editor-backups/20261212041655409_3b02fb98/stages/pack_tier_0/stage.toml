@@ -1,0 +1,14 @@
+[schema]
+version = 4
+
+[stage]
+id = "tier0"
+display_name = "Herramientas y Librerías"
+description = "Mods de utilidad, decoración y rendimiento."
+icon = "minecraft:map"
+category = "Requisitos base"
+scope = "team"
+always_unlocked = true  # No bloquea nada aquí
+
+[requirements]
+items = []

@@ -1,0 +1,74 @@
+[items]
+locked = []
+
+[blocks]
+locked = []
+allowed = []
+
+[fluids]
+locked = []
+allowed = []
+
+[[rules]]
+id = "hierro/rule_mxjy3k75"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:iron_sword"]
+
+[[rules]]
+id = "hierro/rule_mxjy4h8r"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:iron_pickaxe"]
+
+[[rules]]
+id = "hierro/rule_mxjy5dho"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:iron_axe"]
+
+[[rules]]
+id = "hierro/rule_mxjy5ofb"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:iron_hoe"]
+
+[[rules]]
+id = "hierro/rule_mxjy62xi"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:iron_shovel"]
+
+[[rules]]
+id = "hierro/rule_mxjy87ys"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:iron_spear"]
+
+[[rules]]
+id = "hierro/rule_mxjy8eig"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:blast_furnace"]
+
+[[rules]]
+id = "hierro/rule_mxjy8mu3"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:anvil"]

@@ -1,0 +1,8 @@
+# Add grants, revokes, rewards, and challenges here.
+
+[[grants]]
+id = "tier0/grant_mxklkujd"
+repeat = "once"
+scope = "server"
+priority = 0
+condition = { type = "advancement", id = "minecraft:story/root" }

@@ -1,0 +1,10 @@
+# Add grants, revokes, rewards, and challenges here.
+
+[cost]
+items = ["minecraft:cobblestone:32", "minecraft:stick:128", "minecraft:coal:32"]
+xp_levels = 0
+xp_points = 0
+cooldown = "2s"
+refund_percent = 0
+bypass_requirements = false
+

@@ -1,0 +1,10 @@
+{
+  "fallbackColorDistance": 160,
+  "fallbackColorStrength": 1.8,
+  "switchRadius": 32.0,
+  "fallbackColoredLighting": true,
+  "fallbackLightRadius": 16,
+  "fallbackLightIntensity": 0.6,
+  "fallbackLightFalloff": 0.5,
+  "fallbackFacingBoost": 0.5
+}

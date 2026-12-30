@@ -1,0 +1,16 @@
+[schema]
+version = 4
+
+[stage]
+id = "hierro"
+display_name = "Edad de Hierro"
+description = "Herramientas, armadura y utensilios de hierro."
+icon = "minecraft:iron_ingot"
+dependency = ["piedra"]
+category = "Progresión principal"
+scope = "team"
+dependencies = ["piedra", "pack_tier_metales_preciosos"]
+
+[display]
+x = 848
+y = 418

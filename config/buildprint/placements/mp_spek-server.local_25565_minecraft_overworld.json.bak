@@ -1,0 +1,109 @@
+[
+  {
+    "file": "/home/spek/.sklauncher/instances/1-21-1-modded/schematics/Marketplace/netherportalswordwmkk.schem",
+    "name": "netherportalswordwmkk",
+    "dimension": "minecraft:overworld",
+    "originX": -380,
+    "originY": 44,
+    "originZ": -468,
+    "rotation": "CW_90",
+    "mirror": "NONE",
+    "visible": false,
+    "showFilter": "ALL",
+    "showCustom": 0,
+    "sliceEnabled": false,
+    "sliceAxis": "Y",
+    "sliceLevel": 0,
+    "sliceThickness": 1,
+    "focusOnly": false,
+    "ignoreAir": false,
+    "groupFolded": false,
+    "worldFingerprint": {
+      "v": 1,
+      "samples": [
+        {
+          "cx": -24,
+          "cz": -30,
+          "dim": "minecraft:overworld",
+          "floor": -64,
+          "hash": "873a72b1fcb150db"
+        },
+        {
+          "cx": -23,
+          "cz": -29,
+          "dim": "minecraft:overworld",
+          "floor": -64,
+          "hash": "1a9088706ba74173"
+        },
+        {
+          "cx": -24,
+          "cz": -29,
+          "dim": "minecraft:overworld",
+          "floor": -64,
+          "hash": "5d735901559d397f"
+        },
+        {
+          "cx": -23,
+          "cz": -30,
+          "dim": "minecraft:overworld",
+          "floor": -64,
+          "hash": "bd980d27fcb5bc53"
+        }
+      ]
+    },
+    "worldSign": {
+      "seed": 4040654336479560917,
+      "flat": false,
+      "seaLevel": 63,
+      "age": 4852813,
+      "ageAt": 1798605829,
+      "spawn": "314,83,96"
+    },
+    "worldSignConfirmed": true,
+    "record": {
+      "startedAt": 1798605871761,
+      "lastActiveAt": 1798605883443,
+      "activeMillis": 82000,
+      "sittings": 1,
+      "byHand": 45,
+      "byPrinter": 0,
+      "byPaste": 3457,
+      "blocks": {
+        "minecraft:crimson_trapdoor": 12,
+        "minecraft:dirt": 241,
+        "minecraft:polished_basalt": 6,
+        "minecraft:red_stained_glass_pane": 36,
+        "minecraft:purple_carpet": 108,
+        "minecraft:grass_block": 2,
+        "minecraft:coal_ore": 38,
+        "minecraft:lapis_ore": 4,
+        "minecraft:gravel": 48,
+        "minecraft:blackstone": 34,
+        "minecraft:nether_brick_fence": 6,
+        "minecraft:red_stained_glass": 2,
+        "minecraft:glowstone": 111,
+        "minecraft:crimson_stem": 21,
+        "minecraft:obsidian": 33,
+        "minecraft:polished_blackstone_bricks": 7,
+        "minecraft:red_nether_brick_wall": 24,
+        "minecraft:purple_concrete": 545,
+        "minecraft:blackstone_stairs": 54,
+        "minecraft:andesite": 174,
+        "minecraft:polished_blackstone_brick_wall": 25,
+        "minecraft:granite": 130,
+        "minecraft:polished_blackstone_brick_stairs": 56,
+        "minecraft:nether_portal": 84,
+        "minecraft:copper_ore": 17,
+        "minecraft:purple_stained_glass": 857,
+        "minecraft:diorite": 118,
+        "minecraft:polished_blackstone_button": 6,
+        "minecraft:stone": 568,
+        "minecraft:end_rod": 107,
+        "minecraft:short_grass": 1,
+        "minecraft:chiseled_polished_blackstone": 8,
+        "minecraft:polished_blackstone_brick_slab": 9,
+        "minecraft:iron_ore": 10
+      }
+    }
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "panels": {
+    "buildprint:status": {
+      "mode": "AUTO",
+      "scale": 1.0,
+      "fit": true,
+      "hideWithDebug": true,
+      "hintDone": false
+    },
+    "buildprint:hidden": {
+      "mode": "FULL",
+      "scale": 1.0,
+      "fit": true,
+      "hideWithDebug": true,
+      "hintDone": false
+    },
+    "buildprint:look_at": {
+      "mode": "FULL",
+      "corner": "TOP_LEFT",
+      "scale": 1.0,
+      "fit": true,
+      "hideWithDebug": true,
+      "hintDone": false
+    }
+  },
+  "cards": {
+    "seeThrough": true,
+    "opacity": 80,
+    "roomForChat": true,
+    "hudScale": 0
+  },
+  "layout": 2
+}

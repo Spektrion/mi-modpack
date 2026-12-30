@@ -1,0 +1,149 @@
+{
+    "schemaVersion": 1,
+    "data": {
+        "e7d2301f-84e9-443f-9057-4a879d092b63": {
+            "volume": 0.25,
+            "quality": "1080",
+            "brightness": 1.0,
+            "muted": false,
+            "paused": true,
+            "subtitlesEnabled": false,
+            "savedTimeNanos": 0,
+            "pipOpen": false,
+            "pipSizeFraction": 0.0,
+            "acousticsEnabled": true
+        },
+        "b5059835-633c-4f13-bf1f-56ab4cc71d6f": {
+            "volume": 0.25,
+            "quality": "1080",
+            "brightness": 1.0,
+            "muted": false,
+            "paused": false,
+            "subtitlesEnabled": false,
+            "savedTimeNanos": 0,
+            "pipOpen": false,
+            "pipSizeFraction": 0.0,
+            "acousticsEnabled": true
+        },
+        "2e4f8c8e-01f0-431e-9314-7d8d0fdfce2c": {
+            "volume": 0.25,
+            "quality": "1080",
+            "brightness": 1.0,
+            "muted": false,
+            "paused": true,
+            "subtitlesEnabled": false,
+            "savedTimeNanos": 28259199549,
+            "pipOpen": false,
+            "pipSizeFraction": 0.0,
+            "acousticsEnabled": true
+        },
+        "8f53a67c-8404-42b4-9f44-2bb529fc0240": {
+            "volume": 0.1,
+            "quality": "720",
+            "brightness": 1.0,
+            "muted": false,
+            "paused": false,
+            "subtitlesEnabled": false,
+            "savedTimeNanos": 0,
+            "pipOpen": false,
+            "pipSizeFraction": 0.0,
+            "acousticsEnabled": true
+        },
+        "fcd00a4c-e246-495c-88d6-78ee7f185555": {
+            "volume": 0.25,
+            "quality": "1080",
+            "brightness": 1.0,
+            "muted": false,
+            "paused": false,
+            "subtitlesEnabled": false,
+            "savedTimeNanos": 0,
+            "pipOpen": false,
+            "pipSizeFraction": 0.0,
+            "acousticsEnabled": true
+        },
+        "d2a1d3a5-6f65-475a-865f-52bb44947a1f": {
+            "volume": 0.075,
+            "quality": "1080",
+            "brightness": 1.0,
+            "muted": false,
+            "paused": false,
+            "subtitlesEnabled": false,
+            "savedTimeNanos": 288470995574,
+            "pipOpen": true,
+            "pipSizeFraction": 0.0,
+            "acousticsEnabled": true
+        },
+        "9568c210-8def-4acd-94f4-f030bee140ea": {
+            "volume": 0.5,
+            "quality": "1080",
+            "brightness": 1.0,
+            "muted": false,
+            "paused": true,
+            "subtitlesEnabled": false,
+            "savedTimeNanos": 0,
+            "pipOpen": false,
+            "pipSizeFraction": 0.0,
+            "acousticsEnabled": true
+        },
+        "6db5c308-46fa-4f82-a731-2e9e7181b39d": {
+            "volume": 1.0,
+            "quality": "1080",
+            "brightness": 1.0,
+            "muted": false,
+            "paused": true,
+            "subtitlesEnabled": false,
+            "savedTimeNanos": 198941328798,
+            "pipOpen": false,
+            "pipSizeFraction": 0.0,
+            "acousticsEnabled": true
+        },
+        "2126dd1b-937c-4a6d-a6f6-da88d0c69a22": {
+            "volume": 0.25,
+            "quality": "1080",
+            "brightness": 1.0,
+            "muted": false,
+            "paused": true,
+            "subtitlesEnabled": false,
+            "savedTimeNanos": 11066671519,
+            "pipOpen": false,
+            "pipSizeFraction": 0.0,
+            "acousticsEnabled": true
+        },
+        "e748092c-1369-4085-af4b-73ca673cc282": {
+            "volume": 0.075,
+            "quality": "1080",
+            "brightness": 1.0,
+            "muted": false,
+            "paused": false,
+            "subtitlesEnabled": false,
+            "savedTimeNanos": 59911381331,
+            "pipOpen": false,
+            "pipSizeFraction": 0.0,
+            "acousticsEnabled": true
+        },
+        "ac9555bd-5bcb-4a26-8499-604a4a27424c": {
+            "volume": 0.5,
+            "quality": "1080",
+            "brightness": 1.0,
+            "muted": false,
+            "paused": false,
+            "subtitlesEnabled": false,
+            "savedTimeNanos": 0,
+            "pipOpen": false,
+            "pipSizeFraction": 0.0,
+            "acousticsEnabled": true
+        },
+        "5222a973-357b-4830-b63e-e614be017f2e": {
+            "volume": 0.25,
+            "quality": "1080",
+            "brightness": 1.0,
+            "muted": false,
+            "paused": false,
+            "subtitlesEnabled": false,
+            "savedTimeNanos": 8405353578,
+            "pipOpen": false,
+            "pipSizeFraction": 0.0,
+            "acousticsEnabled": true
+        }
+    }
+}

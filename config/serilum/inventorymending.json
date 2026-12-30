@@ -1,0 +1,15 @@
+{
+	"//": "These settings are easier to change in-game! Mod List -> Inventory Mending -> Config",
+	"Enable Inventory Mending": {
+		"//": "Whether Inventory Mending is enabled. When disabled, none of its features run and its other settings are hidden. Takes effect after a restart.",
+		"value": true
+	},
+	"mendingPriorityOrder": {
+		"//": "Which mending items are repaired first, and which are repaired at all: worn and held items, the toolbar, the rest of the inventory and items inside shulker boxes. order of: equipped, toolbar, inventory, shulker_boxes, a '-' in front turns one off",
+		"value": "equipped,toolbar,inventory,shulker_boxes"
+	},
+	"mendToolbarOnly": {
+		"//": "Whether only the toolbar is searched for mending items and shulker boxes.",
+		"value": false
+	}
+}

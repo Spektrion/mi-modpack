@@ -1,0 +1,22 @@
+# The defaults Papyrus last wrote 'chunkloaders-common.toml' with.
+# Used to tell values left at their default from changed ones; don't edit this file.
+
+[Limitations]
+    maxLoadedChunksPerPlayer = -1
+
+    inactivityTimeout = 10080
+
+    allowLegacyLoadedChunks = true
+
+    canPlayersUseMap = true
+
+[General]
+    singleChunkLoaderRadius = 1
+
+    basicChunkLoaderRadius = 2
+
+    advancedChunkLoaderRadius = 3
+
+    ultimateChunkLoaderRadius = 4
+
+    doRandomTicks = true

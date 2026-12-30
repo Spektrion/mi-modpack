@@ -1,0 +1,6 @@
+[progression]
+enabled = true
+
+grants = []
+revokes = []
+challenges = []

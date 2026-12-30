@@ -1,0 +1,16 @@
+
+
+[cost]
+items = ["create:brass_ingot:64", "minecraft:copper_ingot:256", "create:zinc_ingot:128", "create:andesite_alloy:64", "create:shaft:64", "create:cogwheel:32", "minecraft:iron_ingot:640", "minecraft:ancient_debris:4", "minecraft:diamond:32"]
+xp_levels = 30
+xp_points = 0
+cooldown = "2s"
+refund_percent = 0
+bypass_requirements = false
+
+[[grants]]
+id = "mekanism_2/grant_mxk1etq5"
+repeat = "once"
+scope = "server"
+priority = 0
+condition = { type = "advancement", id = "nether/create_beacon" }

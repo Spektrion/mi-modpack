@@ -1,0 +1,16 @@
+[schema]
+version = 4
+
+[stage]
+id = "piedra"
+display_name = "Tier de Piedra"
+description = "Herramientas, armadura y utensilios de piedra."
+icon = "minecraft:stone"
+dependency = ["tier0"]  # Depende de tier0
+category = "Progresión principal"
+scope = "server"
+dependencies = ["tier0"]
+
+[display]
+x = 850
+y = 350

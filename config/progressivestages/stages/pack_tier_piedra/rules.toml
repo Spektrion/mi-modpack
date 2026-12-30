@@ -1,0 +1,67 @@
+[items]
+# Herramientas y bloques básicos de piedra/hierro
+locked = []
+
+[[rules]]
+id = "piedra/rule_mxjx493v"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:stone_sword"]
+
+[[rules]]
+id = "piedra/rule_mxjx2l66"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:stone_pickaxe"]
+
+[[rules]]
+id = "piedra/rule_mxjx4m4x"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:stone_axe"]
+
+[[rules]]
+id = "piedra/rule_mxjx4t1e"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:stone_hoe"]
+
+[[rules]]
+id = "piedra/rule_mxjx6up1"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:stone_shovel"]
+
+[[rules]]
+id = "piedra/rule_mxjx8as3"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:stone_spear"]
+
+[[rules]]
+id = "piedra/rule_mxjxvplc"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:furnace"]
+
+[[rules]]
+id = "piedra/rule_mxjxxv6m"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:chest"]

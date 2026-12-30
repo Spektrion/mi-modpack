@@ -1,0 +1,14 @@
+[cost]
+items = ["minecraft:stone:32", "minecraft:iron_ingot:16", "minecraft:ladder:64"]
+xp_levels = 0
+xp_points = 0
+cooldown = "2s"
+refund_percent = 0
+bypass_requirements = false
+
+[[grants]]
+id = "hierro/grant_mxjykgmc"
+repeat = "once"
+scope = "server"
+priority = 0
+condition = { type = "advancement", id = "story/smelt_iron" }

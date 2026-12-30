@@ -1,0 +1,18 @@
+[schema]
+version = 4
+
+[stage]
+id = "mekanism_2"
+display_name = "Edad de Mekanism y AE2"
+description = "Generación, procesamiento avanzado y almacenamiento."
+icon = "mekanism:digital_miner"
+dependency = ["create"]
+category = "Progresión principal"
+dependencies = ["create"]
+
+scope = "server"
+dependency_mode = "all"
+dependency_count = 1
+[display]
+x = 848
+y = 623

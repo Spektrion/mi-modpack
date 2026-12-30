@@ -1,0 +1,17 @@
+[schema]
+version = 4
+
+[stage]
+id = "create"
+display_name = "Edad de Create"
+description = "Automatización, aviación y transporte con Create."
+icon = "create:cogwheel"
+category = "Progresión principal"
+dependencies = ["pack_tier_metales_preciosos"]
+
+scope = "server"
+dependency_mode = "all"
+dependency_count = 1
+[display]
+x = 850
+y = 555

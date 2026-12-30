@@ -1,0 +1,12 @@
+[items]
+locked = []
+allowed = []
+priority = 0
+
+[blocks]
+locked = []
+allowed = []
+
+[fluids]
+locked = []
+allowed = []

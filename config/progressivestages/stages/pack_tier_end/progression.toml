@@ -1,0 +1,16 @@
+
+
+[cost]
+items = ["minecraft:ender_pearl:16", "minecraft:diamond:64", "minecraft:gold_ingot:64", "minecraft:emerald:64", "minecraft:iron_ingot:64", "minecraft:nether_star:1"]
+xp_levels = 0
+xp_points = 0
+cooldown = "2s"
+refund_percent = 0
+bypass_requirements = false
+
+[[grants]]
+id = "end/grant_mxk1qb45"
+repeat = "once"
+scope = "player"
+priority = 0
+condition = { type = "advancement", id = "nether/create_beacon" }

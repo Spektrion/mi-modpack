@@ -1,0 +1,22 @@
+[schema]
+version = 4
+
+[stage]
+id = "create"
+display_name = "Edad de Create"
+description = "La era de las máquinas: Create y sus addons, trenes, aviación y paneles solares."
+icon = "create:cogwheel"
+category = "Progresión principal"
+dependencies = ["pack_tier_metales_preciosos"]
+
+scope = "server"
+dependency_mode = "all"
+dependency_count = 1
+[display]
+x = 848
+y = 555
+
+[guide]
+how_to_unlock = "Consigan el logro «Diamonds!» y entreguen los metales, gemas y esmeraldas que pide la etapa, incluido zinc crudo."
+next_steps = "Construyan su primera fábrica con ruedas hidráulicas y molinos, y exploren sus addons. Para la etapa de Mekanism + AE2 preparen latón, mecanismos de precisión y logros más altos, como encantar un ítem."
+where_to_find = "El zinc crudo se mina bajo tierra: es la mena propia de Create. Las esmeraldas están en montañas y se pueden comerciar con aldeanos. Los diamantes, en las capas profundas."

@@ -1,0 +1,21 @@
+[schema]
+version = 4
+
+[stage]
+id = "pack_tier_metales_preciosos"
+display_name = "Tier Metales Preciosos"
+description = ""
+icon = "minecraft:diamond"
+dependencies = ["hierro"]
+priority = 0
+scope = "server"
+
+category = "Progresión principal"
+dependency_mode = "all"
+dependency_count = 1
+[display]
+frame = "task"
+reveal = "always"
+background = "minecraft:textures/gui/advancements/backgrounds/stone.png"
+x = 849
+y = 485

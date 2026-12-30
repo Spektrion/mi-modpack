@@ -1,0 +1,104 @@
+[items]
+# Hornos avanzados y herramientas de netherita
+locked = []
+allowed = []
+priority = 0
+
+[blocks]
+locked = []
+allowed = []
+
+[fluids]
+locked = []
+allowed = []
+
+[structures]
+locked_entry = []
+
+[[rules]]
+id = "netherita/rule_mxk00vja"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "enter"
+targets.dimensions = ["id:minecraft:the_nether"]
+
+[[rules]]
+id = "netherita/rule_mxk0waj4"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:netherite_sword"]
+
+[[rules]]
+id = "netherita/rule_mxk0wsbn"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:netherite_pickaxe"]
+
+[[rules]]
+id = "netherita/rule_mxk0wx28"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:netherite_axe"]
+
+[[rules]]
+id = "netherita/rule_mxk0x7w2"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:netherite_hoe"]
+
+[[rules]]
+id = "netherita/rule_mxk0xhfz"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:netherite_shovel"]
+
+[[rules]]
+id = "netherita/rule_mxk0xu9u"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:netherite_spear"]
+
+[[rules]]
+id = "netherita/rule_mxk0y1uw"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:netherite_helmet"]
+
+[[rules]]
+id = "netherita/rule_mxk0y76l"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:netherite_chestplate"]
+
+[[rules]]
+id = "netherita/rule_mxk0yeqq"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:netherite_leggings"]
+
+[[rules]]
+id = "netherita/rule_mxk0zfez"
+effect = "lock"
+stage_state = "missing"
+priority = 100
+action = "use"
+targets.items = ["id:minecraft:netherite_boots"]

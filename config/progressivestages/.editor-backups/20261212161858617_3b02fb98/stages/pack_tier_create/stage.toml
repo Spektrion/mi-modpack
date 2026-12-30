@@ -1,0 +1,22 @@
+[schema]
+version = 4
+
+[stage]
+id = "create"
+display_name = "Edad de Create"
+description = "Entrada al Nether y herramientas de netherita."
+icon = "create:cogwheel"
+category = "Progresión principal"
+dependencies = ["pack_tier_metales_preciosos"]
+
+scope = "server"
+dependency_mode = "all"
+dependency_count = 1
+[display]
+x = 848
+y = 555
+
+[guide]
+how_to_unlock = "Entreguen la obsidiana que pide la etapa. Hace falta un pico de diamante para extraerla."
+next_steps = "Entren al Nether, busquen escombros antiguos y fabriquen equipo de netherita. Necesitarán varas de blaze y netherita para la etapa de Mekanism + AE2."
+where_to_find = "La obsidiana se forma al caer agua sobre lava y se extrae con pico de diamante."
